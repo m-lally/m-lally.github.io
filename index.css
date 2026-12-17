@@ -1485,6 +1485,26 @@ h3.section-title {
   box-shadow: none !important;
 }
 
+/* Calendly popup: let the booking form fill the viewport instead of Calendly's
+   fixed 1000x700 box, which leaves the form scrolling inside the container.
+   Calendly's widget.css loads after this stylesheet, hence !important. */
+body .calendly-overlay .calendly-popup {
+  width: min(1040px, 94vw) !important;
+  max-width: min(1040px, 94vw) !important;
+  height: min(92vh, 980px) !important;
+  max-height: 92vh !important;
+}
+
+body .calendly-overlay .calendly-popup-content {
+  height: 100% !important;
+  max-height: 100% !important;
+}
+
+body .calendly-overlay .calendly-popup-content iframe {
+  width: 100% !important;
+  height: 100% !important;
+}
+
 @media print {
   html,
   body,
