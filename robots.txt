@@ -2,3 +2,6 @@ User-agent: *
 Allow: /
 
 Sitemap: https://m-lally.github.io/sitemap.xml
+
+# LLM-friendly profile: https://m-lally.github.io/llms.txt
+# Machine-readable profile: https://m-lally.github.io/profile.json

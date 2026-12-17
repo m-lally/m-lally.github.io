@@ -864,7 +864,7 @@ h3.section-title {
   display: flex;
   flex-direction: column;
   min-height: 210px;
-  padding: 22px;
+  padding: 30px;
   border: 1px solid rgba(244, 239, 230, 0.16);
   border-radius: 8px;
   background: linear-gradient(145deg, rgba(255, 255, 255, 0.075), rgba(255, 255, 255, 0.025)), rgba(23, 30, 39, 0.82);
@@ -898,14 +898,14 @@ h3.section-title {
 }
 .build-card h3 {
   margin: 0 0 8px;
-  color: #f4efe6;
+  color: #d7d0c3;
   font-size: 1.04rem;
   font-weight: 800;
   line-height: 1.25;
 }
 .build-card p {
   margin: 0;
-  color: #aeb8c4;
+  color: #d7d0c3;
   font-size: 0.9rem;
   line-height: 1.55;
 }
@@ -917,6 +917,79 @@ h3.section-title {
   .build-card--wide {
     grid-column: auto;
   }
+}
+
+
+/* ---------- Qualifications ---------- */
+.qualification-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+@media (max-width: 850px) {
+  .qualification-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.qualification-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-height: 170px;
+  padding: 30px;
+  border: 1px solid rgba(244, 239, 230, 0.16);
+  border-radius: 8px;
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.075), rgba(255, 255, 255, 0.025)), rgba(23, 30, 39, 0.82);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.22);
+  transition: transform 180ms ease, border-color 180ms ease, background 180ms ease;
+}
+.qualification-card::before {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 3px;
+  border-radius: 8px 0 0 8px;
+  background: linear-gradient(#51d6c4, #d97732);
+}
+.qualification-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(244, 239, 230, 0.32);
+  background: rgba(32, 42, 54, 0.9);
+}
+.qualification-card i {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  margin-bottom: 18px;
+  border-radius: 8px;
+  background: rgba(81, 214, 196, 0.1);
+  color: #51d6c4;
+  font-size: 1.05rem;
+}
+.qualification-card h3 {
+  margin: 0 0 8px;
+  color: #d7d0c3;
+  font-size: 1.04rem;
+  font-weight: 800;
+  line-height: 1.25;
+}
+.qualification-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 0;
+  color: #d7d0c3;
+  font-size: 0.9rem;
+  line-height: 1.55;
+}
+.qualification-awarding-body {
+  font-weight: 700;
+}
+.qualification-year {
+  opacity: 0.85;
 }
 
 /* ---------- Technology ---------- */
@@ -1309,6 +1382,7 @@ h3.section-title {
 }
 
 .pdf-export .build-grid,
+.pdf-export .qualification-grid,
 .pdf-export .tech-grid,
 .pdf-export .systems-grid,
 .pdf-export .ai-split,
@@ -1328,6 +1402,7 @@ h3.section-title {
 .pdf-export .education-card,
 .pdf-export .job-wrapper,
 .pdf-export .build-card,
+.pdf-export .qualification-card,
 .pdf-export .tech-category,
 .pdf-export .system-diagram,
 .pdf-export .ai-capabilities {
@@ -1357,6 +1432,7 @@ h3.section-title {
 .pdf-export .note-card p,
 .pdf-export .section-lead,
 .pdf-export .build-card p,
+.pdf-export .qualification-card p,
 .pdf-export .tech-list li,
 .pdf-export .diagram-node,
 .pdf-export .ai-copy p,
@@ -1368,6 +1444,7 @@ h3.section-title {
 
 .pdf-export .section-heading h2,
 .pdf-export .build-card h3,
+.pdf-export .qualification-card h3,
 .pdf-export .tech-category h3,
 .pdf-export .diagram-title,
 .pdf-export .ai-lede,

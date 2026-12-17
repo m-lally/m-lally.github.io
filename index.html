@@ -1,11 +1,13 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-GB">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="color-scheme" content="dark light" />
     <meta name="theme-color" content="#10151c" />
     <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="language" content="en-GB" />
+    <meta http-equiv="content-language" content="en-GB" />
     <link rel="icon" type="image/svg+xml" href="./favicon-cv.svg?v=20260222" />
     <link rel="shortcut icon" href="./favicon-cv.svg?v=20260222" />
     <link rel="apple-touch-icon" href="./avatar.jpg" />
@@ -16,7 +18,10 @@
       rel="preload"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
       as="style"
-      onload="this.onload=null;this.rel='stylesheet'"
+      onload="
+        this.onload = null;
+        this.rel = 'stylesheet';
+      "
     />
     <noscript
       ><link
@@ -34,10 +39,67 @@
     />
     <meta name="author" content="Marc Lally" />
     <meta
+      name="subject"
+      content="Senior Full Stack / Platform Engineer — professional CV and profile"
+    />
+    <meta name="contact" content="marc.lally@gmail.com" />
+    <meta
+      name="application-name"
+      content="Marc Lally — Senior Full Stack / Platform Engineer"
+    />
+    <meta name="apple-mobile-web-app-title" content="Marc Lally" />
+    <meta name="format-detection" content="telephone=yes" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta
+      name="abstract"
+      content="Professional CV and profile of Marc Lally, Senior Full Stack / Platform Engineer specialising in TypeScript, Node.js, Rust, React, AWS, distributed systems, payments and applied AI."
+    />
+    <meta
+      name="topic"
+      content="Software engineering, full stack development, platform engineering, distributed systems, AI engineering, payments, security"
+    />
+    <meta name="classification" content="Professional CV and portfolio" />
+    <meta name="copyright" content="© 2026 Marc Lally" />
+    <meta name="dcterms.modified" content="2026-12-17" />
+    <meta
+      name="dcterms.subject"
+      content="Marc Lally — Senior Full Stack / Platform Engineer — CV, skills, experience and qualifications"
+    />
+    <meta name="dcterms.rightsHolder" content="Marc Lally" />
+    <meta name="geo.region" content="GB" />
+    <meta name="geo.placename" content="United Kingdom" />
+    <meta
       name="keywords"
       content="Marc Lally, Senior Full Stack Engineer, Platform Engineer, TypeScript, Node.js, React, AWS, Distributed Systems, AI Engineering, London"
     />
     <link rel="canonical" href="https://m-lally.github.io/" />
+    <link rel="author" href="https://m-lally.github.io/" />
+    <link rel="me" href="https://github.com/m-lally" />
+    <link rel="me" href="https://www.linkedin.com/in/marclally/" />
+    <link
+      rel="sitemap"
+      type="application/xml"
+      title="Sitemap"
+      href="https://m-lally.github.io/sitemap.xml"
+    />
+    <link
+      rel="alternate"
+      type="text/plain"
+      title="LLM-friendly profile (llms.txt)"
+      href="https://m-lally.github.io/llms.txt"
+    />
+    <link
+      rel="alternate"
+      type="text/plain"
+      title="LLM-friendly full profile (llms-full.txt)"
+      href="https://m-lally.github.io/llms-full.txt"
+    />
+    <link
+      rel="alternate"
+      type="application/json"
+      title="Machine-readable profile (profile.json)"
+      href="https://m-lally.github.io/profile.json"
+    />
 
     <meta
       property="og:title"
@@ -60,6 +122,25 @@
     <meta property="og:site_name" content="Marc Lally" />
     <meta property="profile:first_name" content="Marc" />
     <meta property="profile:last_name" content="Lally" />
+    <meta property="profile:username" content="m-lally" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta
+      property="og:image:secure_url"
+      content="https://m-lally.github.io/avatar.jpg"
+    />
+    <meta property="og:email" content="marc.lally@gmail.com" />
+    <meta property="og:phone_number" content="+447516029946" />
+    <meta property="og:updated_time" content="2026-12-17T00:00:00+00:00" />
+    <meta property="og:see_also" content="https://github.com/m-lally" />
+    <meta
+      property="og:see_also"
+      content="https://www.linkedin.com/in/marclally/"
+    />
+    <meta
+      property="article:modified_time"
+      content="2026-12-17T00:00:00+00:00"
+    />
+    <meta property="article:author" content="https://m-lally.github.io/" />
 
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:site" content="@m_lally" />
@@ -72,14 +153,21 @@
       name="twitter:description"
       content="Senior Software Engineer specialising in TypeScript, Node.js, React, AWS, distributed systems and applied AI. Design, architecture and production delivery across the full stack."
     />
-    <meta
-      name="twitter:image"
-      content="https://m-lally.github.io/avatar.jpg"
-    />
+    <meta name="twitter:image" content="https://m-lally.github.io/avatar.jpg" />
     <meta
       name="twitter:image:alt"
       content="Marc Lally — Senior Full Stack / Platform Engineer"
     />
+    <meta name="twitter:label1" content="Role" />
+    <meta
+      name="twitter:data1"
+      content="Senior Full Stack / Platform Engineer"
+    />
+    <meta name="twitter:label2" content="Location" />
+    <meta name="twitter:data2" content="United Kingdom · Remote" />
+    <meta name="twitter:url" content="https://m-lally.github.io/" />
+    <meta name="twitter:image:width" content="350" />
+    <meta name="twitter:image:height" content="350" />
     <link href="./index.css" rel="stylesheet" />
     <script type="application/ld+json">
       {
@@ -94,7 +182,9 @@
             "jobTitle": "Senior Full Stack / Platform Engineer",
             "description": "Senior Software Engineer specialising in TypeScript, Node.js, React, AWS, distributed systems and applied AI. Design, architecture and production delivery across the full stack.",
             "url": "https://m-lally.github.io/",
-            "image": "https://m-lally.github.io/avatar.jpg",
+            "image": {
+              "@id": "https://m-lally.github.io/#avatar"
+            },
             "email": "mailto:marc.lally@gmail.com",
             "telephone": "+447516029946",
             "sameAs": [
@@ -110,11 +200,104 @@
               "Distributed Systems",
               "AI Engineering",
               "Serverless",
-              "Platform Engineering"
+              "Platform Engineering",
+              "Rust",
+              "Python",
+              "GraphQL",
+              "Microservices",
+              "Event-Driven Architecture",
+              "PostgreSQL",
+              "DynamoDB",
+              "Payments",
+              "Security",
+              "AWS Lambda",
+              "AI Agents",
+              "LLM Applications",
+              "Peer-to-peer Networking",
+              "Web Architecture"
             ],
             "address": {
               "@type": "PostalAddress",
               "addressCountry": "GB"
+            },
+            "hasOccupation": {
+              "@type": "Occupation",
+              "name": "Senior Full Stack / Platform Engineer",
+              "occupationalCategory": "Software Engineering",
+              "skills": "TypeScript, Node.js, React, AWS, Rust, Python, distributed systems, AI engineering, payments and security"
+            },
+            "alumniOf": {
+              "@type": "CollegeOrUniversity",
+              "name": "University College London",
+              "url": "https://www.ucl.ac.uk/",
+              "sameAs": "https://www.ucl.ac.uk/"
+            },
+            "hasCredential": [
+              {
+                "@type": "EducationalOccupationalCredential",
+                "credentialCategory": "degree",
+                "name": "Computer Science BSc",
+                "educationalLevel": "Bachelor of Science",
+                "recognizedBy": {
+                  "@type": "Organization",
+                  "name": "University College London",
+                  "url": "https://www.ucl.ac.uk/",
+                  "sameAs": "https://www.ucl.ac.uk/"
+                },
+                "dateCreated": "1992"
+              },
+              {
+                "@type": "EducationalOccupationalCredential",
+                "credentialCategory": "certification",
+                "name": "AWS Certified Solutions Architect and Engineer",
+                "recognizedBy": {
+                  "@type": "Organization",
+                  "name": "AWS"
+                },
+                "dateCreated": "2018"
+              }
+            ],
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "contactType": "professional",
+              "email": "marc.lally@gmail.com",
+              "telephone": "+447516029946",
+              "availableLanguage": ["English"]
+            },
+            "knowsLanguage": [
+              {
+                "@type": "Language",
+                "name": "English"
+              }
+            ],
+            "nationality": {
+              "@type": "Country",
+              "name": "United Kingdom"
+            },
+            "seeks": {
+              "@type": "Demand",
+              "name": "Senior / Staff Full Stack Engineering, Platform Engineering, Node.js / TypeScript Engineering, Distributed Systems, Peer-to-peer Networking, Applied AI / AI Platform Engineering"
+            },
+            "mainEntityOfPage": {
+              "@id": "https://m-lally.github.io/#webpage"
+            },
+            "homeLocation": {
+              "@type": "Place",
+              "address": {
+                "@type": "PostalAddress",
+                "addressCountry": "GB"
+              }
+            },
+            "workLocation": {
+              "@type": "Place",
+              "address": {
+                "@type": "PostalAddress",
+                "addressCountry": "GB"
+              }
+            },
+            "worksFor": {
+              "@type": "Organization",
+              "name": "PayStacks"
             }
           },
           {
@@ -125,26 +308,105 @@
             "description": "Senior Software Engineer specialising in TypeScript, Node.js, React, AWS, distributed systems and applied AI.",
             "inLanguage": "en-GB",
             "isPartOf": {
-              "@type": "WebSite",
-              "@id": "https://m-lally.github.io/#website",
-              "name": "Marc Lally",
-              "url": "https://m-lally.github.io/",
-              "publisher": { "@id": "https://m-lally.github.io/#person" }
+              "@id": "https://m-lally.github.io/#website"
             },
-            "about": { "@id": "https://m-lally.github.io/#person" },
-            "mainEntity": { "@id": "https://m-lally.github.io/#person" },
-            "dateModified": "2026-03-30",
+            "about": {
+              "@id": "https://m-lally.github.io/#person"
+            },
+            "mainEntity": {
+              "@id": "https://m-lally.github.io/#person"
+            },
+            "dateModified": "2026-12-17",
             "breadcrumb": {
-              "@type": "BreadcrumbList",
-              "itemListElement": [
-                {
-                  "@type": "ListItem",
-                  "position": 1,
-                  "name": "Home",
-                  "item": "https://m-lally.github.io/"
-                }
-              ]
-            }
+              "@id": "https://m-lally.github.io/#breadcrumb"
+            },
+            "hasPart": [
+              {
+                "@type": "WebPageElement",
+                "name": "Experience",
+                "url": "https://m-lally.github.io/#experience"
+              },
+              {
+                "@type": "WebPageElement",
+                "name": "Qualifications",
+                "url": "https://m-lally.github.io/#qualifications-title"
+              },
+              {
+                "@type": "WebPageElement",
+                "name": "Technology",
+                "url": "https://m-lally.github.io/#tech-title"
+              },
+              {
+                "@type": "WebPageElement",
+                "name": "AI Engineering",
+                "url": "https://m-lally.github.io/#ai-title"
+              },
+              {
+                "@type": "WebPageElement",
+                "name": "Currently interested in",
+                "url": "https://m-lally.github.io/#interests-title"
+              },
+              {
+                "@type": "WebPageElement",
+                "name": "What I build",
+                "url": "https://m-lally.github.io/#build-title"
+              },
+              {
+                "@type": "WebPageElement",
+                "name": "Engineering profile",
+                "url": "https://m-lally.github.io/#profile-title"
+              }
+            ],
+            "primaryImageOfPage": {
+              "@id": "https://m-lally.github.io/#avatar"
+            },
+            "author": {
+              "@id": "https://m-lally.github.io/#person"
+            },
+            "copyrightHolder": {
+              "@id": "https://m-lally.github.io/#person"
+            },
+            "isAccessibleForFree": true,
+            "keywords": "Marc Lally, Senior Full Stack Engineer, Platform Engineer, TypeScript, Node.js, Rust, React, AWS, distributed systems, AI engineering, payments, security, UK"
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://m-lally.github.io/#website",
+            "name": "Marc Lally — Senior Full Stack / Platform Engineer",
+            "alternateName": "Marc Lally CV",
+            "url": "https://m-lally.github.io/",
+            "description": "Professional profile and CV of Marc Lally, Senior Full Stack / Platform Engineer.",
+            "inLanguage": "en-GB",
+            "publisher": {
+              "@id": "https://m-lally.github.io/#person"
+            },
+            "copyrightHolder": {
+              "@id": "https://m-lally.github.io/#person"
+            },
+            "copyrightYear": 2026,
+            "license": "https://opensource.org/licenses/MIT"
+          },
+          {
+            "@type": "ImageObject",
+            "@id": "https://m-lally.github.io/#avatar",
+            "url": "https://m-lally.github.io/avatar.jpg",
+            "contentUrl": "https://m-lally.github.io/avatar.jpg",
+            "width": 350,
+            "height": 350,
+            "caption": "Marc Lally — Senior Full Stack / Platform Engineer",
+            "encodingFormat": "image/jpeg"
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://m-lally.github.io/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://m-lally.github.io/"
+              }
+            ]
           }
         ]
       }
@@ -152,7 +414,7 @@
   </head>
 
   <body>
-    <div id="content" class="resume-wrapper">
+    <main id="content" class="resume-wrapper">
       <section class="profile section-padding">
         <div class="container">
           <div class="contact-info clearfix">
@@ -183,7 +445,8 @@
                   href="https://github.com/m-lally"
                   aria-label="GitHub"
                   data-label="GitHub"
-                 rel="noopener noreferrer">
+                  rel="noopener noreferrer"
+                >
                   <p>
                     <i
                       class="fab fa-github social-icon social-icon--github"
@@ -196,7 +459,8 @@
                   href="https://www.linkedin.com/in/marclally/"
                   aria-label="LinkedIn"
                   data-label="LinkedIn"
-                 rel="noopener noreferrer">
+                  rel="noopener noreferrer"
+                >
                   <p>
                     <i
                       class="fab fa-linkedin social-icon"
@@ -248,7 +512,8 @@
                   id="meetingLink"
                   aria-label="Book a meeting"
                   data-label="Book Meeting"
-                 rel="noopener noreferrer">
+                  rel="noopener noreferrer"
+                >
                   <i class="fa fa-calendar-check" aria-hidden="true"></i>
                   <span>Book Meeting</span>
                 </a>
@@ -257,7 +522,10 @@
 
             <div class="hero-focus-panel" aria-label="Current focus">
               <span>Current focus</span>
-              <strong>Distributed systems + <span class="nowrap">AI Engineering</span></strong>
+              <strong
+                >Distributed systems +
+                <span class="nowrap">AI Engineering</span></strong
+              >
               <p>
                 Cloud-native platforms, serverless architecture, secure payment
                 and identity systems, and production AI workflows — built with
@@ -269,6 +537,38 @@
                 <span>AI Workflows</span>
               </div>
             </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="site-section qualifications section-padding"
+        aria-labelledby="qualifications-title"
+      >
+        <div class="container">
+          <div class="section-heading">
+            <span class="eyebrow">Background</span>
+            <h2 id="qualifications-title">Qualifications</h2>
+          </div>
+          <div class="qualification-grid">
+            <article class="qualification-card">
+              <i class="fas fa-graduation-cap" aria-hidden="true"></i>
+              <h3>Computer Science BSc</h3>
+              <p class="qualification-meta">
+                <span class="qualification-awarding-body"
+                  >University College London</span
+                >
+                <span class="qualification-year">1992</span>
+              </p>
+            </article>
+            <article class="qualification-card">
+              <i class="fas fa-certificate" aria-hidden="true"></i>
+              <h3>AWS Certified Solutions Architect and Engineer</h3>
+              <p class="qualification-meta">
+                <span class="qualification-awarding-body">AWS</span>
+                <span class="qualification-year">2018</span>
+              </p>
+            </article>
           </div>
         </div>
       </section>
@@ -288,7 +588,11 @@
               <h3>Full Stack Systems</h3>
               <p>
                 React, TypeScript, Node.js, REST/GraphQL APIs and modern web
-                architecture — from component systems to service boundaries.
+                architecture — from component systems to service boundaries. I
+                design and build cohesive full-stack systems that integrate user
+                interfaces, business logic and data layers into unified,
+                maintainable platforms — with a focus on component reusability,
+                API consistency and reliable data flow across the whole stack.
               </p>
             </article>
             <article class="build-card">
@@ -352,9 +656,9 @@
                 I design distributed systems that handle payments and
                 high-throughput traffic — with transaction reliability,
                 idempotency and security designed in from the start. I build
-                serverless platforms on AWS (Lambda, API Gateway, SQS,
-                DynamoDB) and care about failure modes, observability and
-                operational simplicity as much as feature delivery.
+                serverless platforms on AWS (Lambda, API Gateway, SQS, DynamoDB)
+                and care about failure modes, observability and operational
+                simplicity as much as feature delivery.
               </p>
               <p>
                 Increasingly I apply that discipline to AI. I build agents and
@@ -370,15 +674,15 @@
               </span>
               <p>
                 I have led technical delivery across enterprise and startup
-                teams — owning architecture, API contracts, CI/CD,
-                observability and engineering standards, and mentoring
-                engineers through system design and operational maturity.
+                teams — owning architecture, API contracts, CI/CD, observability
+                and engineering standards, and mentoring engineers through
+                system design and operational maturity.
               </p>
               <p>
                 I translate business requirements into coherent technical
-                direction: clear service boundaries, data ownership and
-                delivery plans that keep teams moving at velocity without
-                compromising platform integrity.
+                direction: clear service boundaries, data ownership and delivery
+                plans that keep teams moving at velocity without compromising
+                platform integrity.
               </p>
             </div>
           </div>
@@ -474,7 +778,6 @@
                 <li>Redis</li>
                 <li>Elasticsearch</li>
                 <li>DynamoDB</li>
-                <li>GraphQL</li>
                 <li>MySQL</li>
               </ul>
             </div>
@@ -496,10 +799,13 @@
         </div>
       </section>
 
-
-      <section class="experience section-padding" id="experience">
+      <section
+        class="experience section-padding"
+        id="experience"
+        aria-labelledby="experience-title"
+      >
         <div class="container">
-          <h3 class="experience-title">Experience</h3>
+          <h3 class="experience-title" id="experience-title">Experience</h3>
           <div class="experience-wrapper">
             <div class="company-wrapper clearfix">
               <div class="experience-title">PayStacks</div>
@@ -508,7 +814,6 @@
 
             <div class="job-wrapper clearfix">
               <div class="experience-title">CTO & Founder</div>
-              <div class="contract-badge">Contract</div>
 
               <div class="tech-stack">
                 <span class="tech-tag">React.js</span>
@@ -531,16 +836,15 @@
                     <span>
                       Founder and technical lead for an enterprise-grade payment
                       services gateway: a high-security REST API in Rust with
-                      SDKs across every major language, runtime and mobile
-                      platform, plus a full sandbox for unlimited integration
-                      testing.
+                      SDKs for Rust, TypeScript, and Node.js, plus a full
+                      sandbox for unlimited integration testing.
                     </span>
                   </li>
                   <li>
                     <i class="fas fa-layer-group"></i>
                     <span>
-                      Designed the platform around transaction integrity —
-                      Hydra Ephemeral Channel Encryption derives a per-request
+                      Designed the platform around transaction integrity — Hydra
+                      Ephemeral Channel Encryption derives a per-request
                       AES-256-GCM key via HKDF-SHA256, bound with HMAC-SHA256,
                       tying every API call to its exact request path and
                       timestamp.
@@ -561,7 +865,7 @@
                       Own the full-stack product: Next.js/React frontend with
                       animated dashboards, a workbench and extensive audit and
                       security logs — covered by comprehensive testing with
-                      viTest and Jest, and Playwright for E2E.
+                      Vitest and Jest, and Playwright for E2E.
                     </span>
                   </li>
                   <li>
@@ -589,9 +893,7 @@
             <div class="section-divider"></div>
 
             <div class="company-wrapper clearfix">
-              <div class="experience-title">
-                Virgin Atlantic
-              </div>
+              <div class="experience-title">Virgin Atlantic</div>
               <div class="time">February 2025 - January 2026</div>
             </div>
 
@@ -603,7 +905,7 @@
                 <span class="tech-tag">TypeScript</span>
                 <span class="tech-tag">Serverless</span>
                 <span class="tech-tag">AWS</span>
-                <span class="tech-tag">PostgreSQl</span>
+                <span class="tech-tag">PostgreSQL</span>
                 <span class="tech-tag">OAuth 2.0</span>
                 <span class="tech-tag">JWT</span>
                 <span class="tech-tag">AI Workflows</span>
@@ -624,7 +926,7 @@
                     <span>
                       Delivered high-throughput Node.js microservices on AWS
                       Lambda and DynamoDB, implementing fine-grained IAM
-                      policies for secure deployment. Optimized AWS concurrency
+                      policies for secure deployment. Optimised AWS concurrency
                       and execution-context reuse to sustain latency under
                       JWT-authenticated traffic volumes.
                     </span>
@@ -642,7 +944,7 @@
                     <i class="fas fa-lock"></i>
                     <span>
                       Hardened the security posture by integrating threat
-                      modeling and automated dependency scanning into CI/CD
+                      modelling and automated dependency scanning into CI/CD
                       pipelines, building secure-by-default patterns for OAuth
                       2.0 and JWT identity flows.
                     </span>
@@ -650,10 +952,9 @@
                   <li>
                     <i class="fas fa-chart-line"></i>
                     <span>
-                      Aggressive profiling with AWS X-Ray and performance tuning
-                      of DynamoDB GSI/LSI patterns. Scaled platform throughput
-                      via intelligent request batching and SQS-driven async
-                      processing.
+                      Profiled with AWS X-Ray and tuned DynamoDB GSI/LSI
+                      performance. Scaled platform throughput via intelligent
+                      request batching and SQS-driven async processing.
                     </span>
                   </li>
                   <li>
@@ -669,7 +970,7 @@
                     <i class="fas fa-vial"></i>
                     <span>
                       Built AI agents using Pydantic AI, Agents SDK, LangChain,
-                      LangSmith, Gradio and other tools to optimize and control
+                      LangSmith, Gradio and other tools to optimise and control
                       workflows and run DevOps tasks, alongside Lambda functions
                       and state machine workflows.
                     </span>
@@ -709,7 +1010,7 @@
                     <i class="fas fa-rocket"></i>
                     <span>
                       Full-stack development of enterprise-grade AI coding
-                      assistants, optimizing real-time inference delivery and
+                      assistants, optimising real-time inference delivery and
                       high-throughput vector indexing workflows.
                     </span>
                   </li>
@@ -732,7 +1033,7 @@
                   <li>
                     <i class="fas fa-tachometer-alt"></i>
                     <span>
-                      Optimized frontend performance and state management
+                      Optimised frontend performance and state management
                       (Redux/Zustand), reducing client-side latency for large
                       repositories.
                     </span>
@@ -745,20 +1046,12 @@
                       stability across diverse deployment environments.
                     </span>
                   </li>
-                  <li>
-                    <i class="fas fa-robot"></i>
-                    <span>
-                      Developed agentic workflows for automated technical design
-                      reviews, leveraging LLMs for context-aware code reasoning
-                      and architectural consistency checks, with Pydantic AI,
-                      Agents SDK, LangChain, LangSmith, Gradio and FastAPI.
-                    </span>
-                  </li>
+
                   <li>
                     <i class="fas fa-tachometer-alt"></i>
                     <span>
                       Designed and built scalable frontend interfaces using
-                      Next.js, React and various frontend javascript frameworks
+                      Next.js, React and various frontend JavaScript frameworks
                       and libraries to support extension of functions or new
                       features.
                     </span>
@@ -794,7 +1087,7 @@
                     <i class="fas fa-project-diagram"></i>
                     <span>
                       Engineered a horizontally-scalable GraphQL layer (Apollo
-                      Server) on Node.js/Lambda. Optimized data fetching for
+                      Server) on Node.js/Lambda. Optimised data fetching for
                       high-throughput daily transactions through Dataloader
                       batching and Redis-based caching strategies.
                     </span>
@@ -921,7 +1214,7 @@
                   <li>
                     <i class="fas fa-trophy"></i>
                     <span>
-                      Resolved critical dev bugs and issuess through systematic
+                      Resolved critical dev bugs and issues through systematic
                       root cause analysis, establishing post-mortem practices
                       that converted failures into long-term system
                       improvements.
@@ -931,7 +1224,7 @@
                     <i class="fas fa-anchor"></i>
                     <span>
                       Designed and built backend Serverless API to support
-                      builds taking place for Chillys and Big Green Egg. Built
+                      builds taking place for Chilly's and Big Green Egg. Built
                       frontends in Next.js, Vue.js and React.js
                     </span>
                   </li>
@@ -942,7 +1235,7 @@
             <div class="section-divider"></div>
 
             <div class="company-wrapper clearfix">
-              <div class="experience-title">Sainsburys Digital</div>
+              <div class="experience-title">Sainsbury's Digital</div>
               <div class="time">December 2020 - June 2021</div>
             </div>
 
@@ -973,9 +1266,9 @@
                   <li>
                     <i class="fas fa-tachometer-alt"></i>
                     <span>
-                      Optimized the critical rendering path; reduced React
-                      bundle sizes and slashed LCP through aggressive
-                      code-splitting and asset optimization.
+                      Optimised the critical rendering path; reduced React
+                      bundle sizes and slashed LCP through targeted
+                      code-splitting and asset optimisation.
                     </span>
                   </li>
                   <li>
@@ -1060,7 +1353,7 @@
                   <li>
                     <i class="fas fa-database"></i>
                     <span>
-                      Optimized PostgreSQL and DynamoDB schema designs to meet
+                      Optimised PostgreSQL and DynamoDB schema designs to meet
                       sub-50ms p95 latency targets. Implemented multi-layer
                       caching (Redis/CloudFront) to achieve performance gains.
                     </span>
@@ -1084,14 +1377,13 @@
                   <li>
                     <i class="fas fa-tachometer-alt"></i>
                     <span>
-                      Aggressively tuned Lambda resource allocation and cold
-                      starts, cutting execution time and infrastructure burn.
-                      Architect and build AWS Lambda infrastructure to support
-                      the web ordering system and various internal tools using
-                      Terraform and CloudFormation. Build Serverless
-                      functionality using AWS SQS, SNS and Lambda to replace
-                      legacy services and ensure high availability and
-                      scalability.
+                      Tuned Lambda resource allocation and cold starts, cutting
+                      execution time and infrastructure burn. Architect and
+                      build AWS Lambda infrastructure to support the web
+                      ordering system and various internal tools using Terraform
+                      and CloudFormation. Build Serverless functionality using
+                      AWS SQS, SNS and Lambda to replace legacy services and
+                      ensure high availability and scalability.
                     </span>
                   </li>
                   <li>
@@ -1121,7 +1413,7 @@
                 <span class="tech-tag">React.js</span>
                 <span class="tech-tag">Node.js</span>
                 <span class="tech-tag">Vanilla JS</span>
-                <span class="tech-tag">ElasticSearch</span>
+                <span class="tech-tag">Elasticsearch</span>
                 <span class="tech-tag">TypeScript</span>
                 <span class="tech-tag">TDD</span>
               </div>
@@ -1151,7 +1443,7 @@
                     <i class="fas fa-tachometer-alt"></i>
                     <span>
                       Reduced bundle sizes and significantly improved Core Web
-                      Vitals through custom Webpack/Vite configurations and
+                      Vitals through custom Webpack configurations and
                       code-splitting strategies.
                     </span>
                   </li>
@@ -1174,7 +1466,7 @@
                   <li>
                     <i class="fas fa-search"></i>
                     <span>
-                      Optimized Elasticsearch query patterns and mapping,
+                      Optimised Elasticsearch query patterns and mapping,
                       reducing search latency across massive financial
                       taxonomies.
                     </span>
@@ -1229,16 +1521,16 @@
                   <li>
                     <i class="fas fa-sync-alt"></i>
                     <span>
-                      Architected CI/CD pipelines using GitHub Actions and
-                      Terraform (IaC), slashing deployment cycles from hours to
-                      minutes and enabling 16x faster shipping frequency.
+                      Architected CI/CD pipelines using Terraform (IaC),
+                      slashing deployment cycles from hours to minutes and
+                      enabling 16x faster shipping frequency.
                     </span>
                   </li>
                   <li>
                     <i class="fas fa-chart-line"></i>
                     <span>
-                      Optimized asset delivery and page performance, cutting
-                      load times through aggressive code-splitting and caching
+                      Optimised asset delivery and page performance, cutting
+                      load times through extensive code-splitting and caching
                       strategies.
                     </span>
                   </li>
@@ -1319,7 +1611,7 @@
                     <i class="fas fa-chart-line"></i>
                     <span>
                       Identified and resolved systemic latency issues, dropping
-                      execution times while optimizing cloud infrastructure
+                      execution times while optimising cloud infrastructure
                       costs.
                     </span>
                   </li>
@@ -1389,7 +1681,7 @@
                   <li>
                     <i class="fas fa-database"></i>
                     <span>
-                      Optimized MySQL for CMS platform serving numerous sites;
+                      Optimised MySQL for CMS platform serving numerous sites;
                       reduced page load time.
                     </span>
                   </li>
@@ -1462,7 +1754,7 @@
                   <li>
                     <i class="fas fa-database"></i>
                     <span>
-                      Optimized MySQL for concurrent users; improved load times
+                      Optimised MySQL for concurrent users; improved load times
                       through indexing and caching.
                     </span>
                   </li>
@@ -1508,8 +1800,8 @@
                   <li>
                     <i class="fas fa-tachometer-alt"></i>
                     <span>
-                      Systematically optimized legacy system performance;
-                      implemented database indexing, query optimization, and
+                      Systematically optimised legacy system performance;
+                      implemented database indexing, query optimisation, and
                       caching improving response times
                     </span>
                   </li>
@@ -1526,13 +1818,13 @@
                     <span>
                       Mentored multiple generations of Engineers on Laravel,
                       database design, API development, and debugging
-                      techniques; conducted numerousinterviews.
+                      techniques; conducted numerous interviews.
                     </span>
                   </li>
                   <li>
                     <i class="fas fa-database"></i>
                     <span>
-                      Designed and optimized complex schemas for diverse
+                      Designed and optimised complex schemas for diverse
                       domains; implemented proper normalization and backup
                       procedures ensuring data integrity.
                     </span>
@@ -1594,7 +1886,7 @@
                     <i class="fas fa-graduation-cap"></i>
                     <span>
                       Mentored junior developers on troubleshooting and database
-                      optimization; conducted technical interviews.
+                      optimisation; conducted technical interviews.
                     </span>
                   </li>
                   <li>
@@ -1630,7 +1922,7 @@
                     <span>
                       Developed mission-critical online banking software with
                       stringent security requirements; implemented SSL
-                      encryption, input validation, and threat modeling.
+                      encryption, input validation, and threat modelling.
                     </span>
                   </li>
                   <li>
@@ -1668,7 +1960,7 @@
                   <li>
                     <i class="fas fa-database"></i>
                     <span>
-                      Optimized complex database systems storing terabytes of
+                      Optimised complex database systems storing terabytes of
                       transactional data; ensured data integrity and
                       backup/recovery.
                     </span>
@@ -1697,9 +1989,10 @@
                   <li>
                     <i class="fas fa-credit-card"></i>
                     <span>
-                      Built customer account and transaction web applications
-                      for Next's online division; implemented transactional
-                      integrity and comprehensive audit logging.
+                      Built internal systems for customer accounts and
+                      transactions across Next's internal infrastructure;
+                      implemented transactional integrity and comprehensive
+                      audit logging.
                     </span>
                   </li>
                   <li>
@@ -1714,8 +2007,7 @@
                     <i class="fas fa-lock"></i>
                     <span>
                       Implemented security best practices including password
-                      hashing, secure session management, and encryption
-                      ensuring PCI compliance.
+                      hashing, secure session management, and encryption.
                     </span>
                   </li>
                   <li>
@@ -1723,7 +2015,7 @@
                     <span>
                       Supported production systems through rapid incident
                       response; participated in 24/7 on-call rotation for
-                      mission-critical banking infrastructure.
+                      mission-critical customer systems.
                     </span>
                   </li>
                   <li>
@@ -1764,10 +2056,10 @@
               <p class="ai-lede">I build AI systems as software systems.</p>
               <p>
                 AI agents, LLM orchestration and tool calling are production
-                subsystems like any other. I design agent workflows with the same
-                discipline I apply to payment and identity systems — structured
-                outputs, evaluation, observability, security and reliable
-                integration with the systems around them.
+                subsystems like any other. I design agent workflows with the
+                same discipline I apply to payment and identity systems —
+                structured outputs, evaluation, observability, security and
+                reliable integration with the systems around them.
               </p>
               <p>
                 My advantage is combining AI with software architecture,
@@ -1784,7 +2076,7 @@
                 <i class="fas fa-robot" aria-hidden="true"></i>
                 LLM orchestration &amp; tool calling
               </li>
-<li>
+              <li>
                 <i class="fas fa-check" aria-hidden="true"></i>
                 Structured outputs & validation
               </li>
@@ -1819,23 +2111,32 @@
             <h2 id="interests-title">Currently interested in</h2>
           </div>
           <p class="section-lead">
-            I'm drawn to problems where reliability and scale come from
-            decentralised design — peer-to-peer networking and distributed
-            systems that stay resilient without single points of failure.
+            I specialise in building reliable, distributed systems that
+            prioritise resilience and scalability. My focus is on peer-to-peer
+            networking, distributed architectures, and applied AI platforms
+            designed for production readiness.
           </p>
           <div class="interest-roles">
-            <span class="interest-tag">Senior / Staff Full Stack Engineering</span>
+            <span class="interest-tag"
+              >Senior / Staff Full Stack Engineering</span
+            >
             <span class="interest-tag">Platform Engineering</span>
             <span class="interest-tag">Node.js / TypeScript Engineering</span>
             <span class="interest-tag">Distributed Systems</span>
             <span class="interest-tag">Peer-to-peer Networking</span>
-            <span class="interest-tag">Applied AI / AI Platform Engineering</span>
+            <span class="interest-tag"
+              >Applied AI / AI Platform Engineering</span
+            >
           </div>
-          <p class="interest-locations"><span class="interest-tag">Remote / UK / European opportunities</span></p>
+          <p class="interest-locations">
+            <span class="interest-tag"
+              >Remote / UK / European opportunities</span
+            >
+          </p>
         </div>
       </section>
 
-      <footer class="site-footer">
+      <footer class="site-footer" aria-label="Contact and links">
         <div class="container">
           <div class="footer-inner">
             <span class="footer-label">Connect</span>
@@ -1865,7 +2166,8 @@
                 target="_blank"
                 aria-label="Book a meeting"
                 data-label="Book Meeting"
-               rel="noopener noreferrer">
+                rel="noopener noreferrer"
+              >
                 <p>
                   <i class="fa fa-calendar-check" aria-hidden="true"></i>
                 </p>
@@ -1887,7 +2189,8 @@
                 href="https://github.com/m-lally"
                 aria-label="GitHub"
                 data-label="GitHub"
-               rel="noopener noreferrer">
+                rel="noopener noreferrer"
+              >
                 <p>
                   <i class="fab fa-github" aria-hidden="true"></i>
                 </p>
@@ -1897,7 +2200,8 @@
                 href="https://www.linkedin.com/in/marclally/"
                 aria-label="LinkedIn"
                 data-label="LinkedIn"
-               rel="noopener noreferrer">
+                rel="noopener noreferrer"
+              >
                 <p>
                   <i class="fab fa-linkedin" aria-hidden="true"></i>
                 </p>
@@ -1909,7 +2213,7 @@
       </footer>
 
       <div class="clearfix"></div>
-    </div>
+    </main>
     <script src="index.js?v=20260330-2" defer></script>
   </body>
 </html>
