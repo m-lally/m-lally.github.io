@@ -1,6 +1,6 @@
 # Marc Lally — Senior Full Stack / Platform Engineer
 
-> Professional profile and CV of Marc Lally, a Senior Software Engineer specialising in TypeScript, Node.js, React, AWS, distributed systems and applied AI. Design, architecture and production delivery across the full stack.
+> Professional profile and CV of Marc Lally, a Senior Full Stack / Platform Engineer specialising in TypeScript, Node.js, React, AWS, distributed systems and applied AI. Design, architecture and production delivery across the full stack.
 
 ## Profile
 
@@ -14,11 +14,10 @@
 - GitHub: https://github.com/m-lally
 - LinkedIn: https://www.linkedin.com/in/marclally/
 - Email: marc.lally@gmail.com
-- Phone: +44 7516 029946
 
 ## What he builds
 
-- Full Stack Systems — cohesive full-stack systems integrating user interfaces, business logic and data layers into maintainable platforms, with component reusability, API consistency and reliable data flow.
+- Full Stack Systems — cohesive full-stack systems integrating user interfaces, business logic and data layers into maintainable, reliable platforms.
 - Distributed Systems — event-driven architecture, queues, asynchronous processing, microservices, reliability and observability at scale.
 - Cloud & Infrastructure — cloud-native platforms, serverless architecture, secure payment and identity systems and production AI workflows.
 - AI Engineering — production AI workflows, LLM applications, agents and tool orchestration.
@@ -37,7 +36,6 @@
 ## Qualifications
 
 - Computer Science BSc — University College London, 1992
-- AWS Certified Solutions Architect and Engineer — AWS, 2018
 
 ## Experience
 

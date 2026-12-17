@@ -15,7 +15,6 @@ test("includes responsive viewport meta tag", () => {
 
 test("provides accessible contact links", () => {
   const labels = [
-    "Call +44 7516 029946",
     "Email marc.lally@gmail.com",
     "Book a meeting",
     "Download CV",

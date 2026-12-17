@@ -219,36 +219,6 @@
   }
 
   /**
-   * Swaps the default 'tel:' link with a WhatsApp link for the PDF version.
-   * This provides a better user experience for digital PDF readers.
-   * @function swapPhoneLinkForPdf
-   * @returns {CleanupFn} A function to restore the original phone link attributes.
-   */
-  function swapPhoneLinkForPdf() {
-    const phoneLink = document.getElementById("phoneLink");
-    if (!phoneLink) return () => {};
-
-    const originalHref = phoneLink.getAttribute("href");
-    const originalTarget = phoneLink.getAttribute("target");
-    const originalRel = phoneLink.getAttribute("rel");
-
-    phoneLink.setAttribute("href", "https://wa.me/447516029946");
-    phoneLink.setAttribute("target", "_blank");
-    phoneLink.setAttribute("rel", "noopener noreferrer");
-
-    return function cleanup() {
-      if (originalHref) phoneLink.setAttribute("href", originalHref);
-      else phoneLink.removeAttribute("href");
-
-      if (originalTarget) phoneLink.setAttribute("target", originalTarget);
-      else phoneLink.removeAttribute("target");
-
-      if (originalRel) phoneLink.setAttribute("rel", originalRel);
-      else phoneLink.removeAttribute("rel");
-    };
-  }
-
-  /**
    * Manages the end-to-end client-side PDF generation flow.
    * Handles UI updates, DOM preparation (wrapping, CSS classes), and cleanup.
    * @async
@@ -260,8 +230,6 @@
     const originalText = textNode ? textNode.innerHTML : "Download CV";
     /** @type {CleanupFn} */
     let cleanupWrappedEntries = () => {};
-    /** @type {CleanupFn} */
-    let cleanupPhoneLink = () => {};
 
     try {
       setButtonState(downloadButton, true, originalText);
@@ -271,7 +239,6 @@
         await document.fonts.ready;
       }
 
-      cleanupPhoneLink = swapPhoneLinkForPdf();
       cleanupWrappedEntries = wrapExperienceEntriesForPdf();
       const html2pdf = await loadHtml2Pdf();
       if (!html2pdf) throw new Error("Failed to load html2pdf");
@@ -284,7 +251,6 @@
       console.error("PDF generation failed, falling back to direct download:", error);
       window.location.href = downloadButton.getAttribute("href") || "";
     } finally {
-      cleanupPhoneLink();
       cleanupWrappedEntries();
       document.documentElement.classList.remove("pdf-export");
       setButtonState(downloadButton, false, originalText);
