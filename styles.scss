@@ -672,7 +672,7 @@ img {
   min-height: 26px;
   margin: 0 0 14px;
   padding: 3px 10px;
-  border: 1px solid rgba(217, 119, 50, 0.48);
+  border: 0;
   border-radius: 999px;
   background: transparent;
   color: $paper;
@@ -695,7 +695,7 @@ img {
   align-items: center;
   min-height: 28px;
   padding: 4px 9px;
-  border: 1px solid rgba(81, 214, 196, 0.24);
+  border: 0;
   border-radius: 999px;
   background: transparent;
   color: $paperMuted;
@@ -1106,7 +1106,7 @@ h3.section-title {
     align-items: center;
     min-height: 44px;
     padding: 6px 18px;
-    border: 1px solid rgba(81, 214, 196, 0.4);
+    border: 0;
     border-radius: 999px;
     background: transparent;
     color: $paper;
@@ -1171,7 +1171,7 @@ h3.section-title {
     align-items: center;
     min-height: 30px;
     padding: 4px 11px;
-    border: 1px solid rgba(244, 239, 230, 0.14);
+    border: 0;
     border-radius: 999px;
     background: transparent;
     color: $paperMuted;
@@ -1284,7 +1284,7 @@ h3.section-title {
     align-items: center;
     min-height: 32px;
     padding: 5px 12px;
-    border: 1px solid rgba(217, 119, 50, 0.34);
+    border: 0;
     border-radius: 999px;
     background: transparent;
     color: $paperMuted;
@@ -1380,7 +1380,7 @@ h3.section-title {
   align-items: center;
   min-height: 40px;
   padding: 7px 16px;
-  border: 1px solid rgba(81, 214, 196, 0.3);
+  border: 0;
   border-radius: 999px;
   background: transparent;
   color: $paper;
@@ -1587,17 +1587,27 @@ h3.section-title {
 .pdf-export .interest-tag,
 .pdf-export .principle-list li {
   background: transparent !important;
-  border: 1px solid #c5ccd3 !important;
+  border: 0 !important;
 }
 
-.pdf-export .tech-tag,
-.pdf-export .education-grade,
-.pdf-export .contract-badge,
 .pdf-export .contact-links > a,
 .pdf-export .footer-links a {
   background: transparent !important;
   color: #1f2a33 !important;
   border: 1px solid #c5ccd3 !important;
+  box-shadow: none !important;
+}
+
+.pdf-export .contract-badge,
+.pdf-export .tech-tag,
+.pdf-export .education-grade,
+.pdf-export .tech-list li,
+.pdf-export .interest-tag,
+.pdf-export .principle-list li,
+.pdf-export .core-stack__item {
+  background: transparent !important;
+  color: #1f2a33 !important;
+  border: 0 !important;
   box-shadow: none !important;
 }
 
