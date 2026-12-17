@@ -51,7 +51,8 @@ const ROLE_ICONS = {
     "fas fa-shield-alt",
     "fas fa-tachometer-alt",
     "fas fa-vial",
-    "fas fa-robot"
+    "fas fa-robot",
+    "fas fa-cogs"
   ],
   "Virgin Atlantic": [
     "fas fa-brain",

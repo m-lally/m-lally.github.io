@@ -155,45 +155,45 @@
               "GraphQL",
               "FastAPI",
               "Microservices",
-              "Event-driven systems",
               "API architecture",
-              "Lambda",
-              "API Gateway",
-              "SQS",
-              "SNS",
-              "DynamoDB",
-              "Docker",
-              "Linux",
-              "CI/CD",
-              "Terraform",
-              "CloudFormation",
-              "Infrastructure as Code",
               "OpenAI API",
               "OpenAI Agents SDK",
               "PydanticAI",
               "LangChain",
               "LangSmith",
               "Gradio",
-              "LLM applications",
-              "AI agents",
-              "Structured outputs",
-              "Tool orchestration",
-              "Evaluation",
-              "AI workflows",
+              "Lambda",
+              "API Gateway",
+              "Serverless",
+              "SQS",
+              "SNS",
+              "Event-driven systems",
               "PostgreSQL",
               "MongoDB",
               "Redis",
               "Elasticsearch",
+              "DynamoDB",
               "MySQL",
+              "S3",
               "OAuth 2.0",
               "JWT",
               "IAM",
               "SSO",
-              "PCI DSS",
-              "Stripe",
-              "Adyen",
+              "KMS",
               "Encryption",
               "Threat modelling",
+              "PCI DSS controls",
+              "Stripe",
+              "Adyen",
+              "CloudWatch",
+              "X-Ray",
+              "New Relic",
+              "Docker",
+              "Linux",
+              "CI/CD",
+              "Terraform",
+              "CloudFormation",
+              "Infrastructure as Code",
               "Jest",
               "Vitest",
               "Playwright",
@@ -312,7 +312,7 @@
                   "AI Workflows",
                   "AI Agents"
                 ],
-                "description": "Lead the technical direction of a payment services gateway built around a high-security Rust REST API, with SDKs for Rust, TypeScript and Node.js and a sandbox for integration testing. Designed the platform around transaction integrity: Hydra Ephemeral Channel Encryption derives a per-request AES-256-GCM key via HKDF-SHA256 and uses HMAC-SHA256 to bind each API call to its exact request path and timestamp. Built a hybrid AI/ML model that scores every transaction in real time, with a review queue, threshold controls and online feedback learning to reduce fraud across multiple risk dimensions. Own the full-stack product, including a Next.js and React frontend with animated dashboards, a workbench, and audit and security logs. The codebase is covered by Jest and Vitest unit tests and Playwright end-to-end tests. Built and deployed production agents for social integrations, customer support, sales and security, including agents that mock transactional flows to improve and develop user integrations. Developed agentic workflows for automated technical design reviews, using LLMs for context-aware code reasoning and architectural consistency checks with PydanticAI, OpenAI Agents SDK, LangChain, LangSmith, Gradio and FastAPI."
+                "description": "Lead the technical direction of a payment services gateway built around a high-security Rust REST API, with official SDKs for eight server languages plus web, mobile and Terraform integrations sharing a single canonical payments contract, and a deterministic sandbox for integration testing. Designed Hydra Ephemeral Channel Encryption (HECE): HKDF-SHA256 derives separate per-request AES-256-GCM and HMAC-SHA256 keys, and the HMAC authenticates the HTTP method, canonical request path, sorted query parameters, timestamp and body digest, enforced with a five-minute freshness window and a PostgreSQL single-use request-ID replay cache. Engineered transaction integrity across the payment lifecycle: an eleven-state payment state machine with authorise, capture and refund commands, a PostgreSQL-authoritative idempotency store with lease-based claims and replay windows, and a double-entry ledger with confirmation-gated reconciliation. Built a PostgreSQL-outbox webhook pipeline with HMAC-SHA256 event signatures and dual-secret rotation, exponential backoff retries with dead-lettering and a per-endpoint circuit breaker, alongside SSRF-hardened egress with DNS pinning and private-range blocking. Built a hybrid ML scoring model that combines logistic regression with a statistical anomaly layer across twenty risk features, with multi-tier thresholds, a manual review queue and confidence-weighted feedback updates to model coefficients; scores run as advisory signals on the live transaction path, with no batch retraining pipeline, and precision and recall are tracked in an admin dashboard. Own the full-stack product, including a Next.js and React frontend with animated dashboards, a workbench, and audit and security logs. The codebase is covered by Jest and Vitest unit tests and Playwright end-to-end tests. Architected agent-oriented workflows for support, sales and security with structured tool integration, context handling and human approval paths (the original runtime and routing integrations were later removed, and no autonomous-agent service runs in the current production architecture), designed prompt-driven AI code-review workflows that coordinate parallel review agents for anti-pattern, architecture, performance and security analysis, and run a nine-job GitHub Actions CI covering formatting, linting, contract and OpenAPI parity, migration isolation, dependency auditing and sandbox smoke tests, with release workflows gated by protected environments, Prometheus metrics with alert rules, and rehearsed backup and restore drills."
               },
               {
                 "@type": "EmployeeRole",
@@ -333,7 +333,7 @@
                   "AI Workflows",
                   "AI Agents"
                 ],
-                "description": "Architected AI-assisted security workflows that used vector embeddings to surface anomalies in high-throughput identity logs, improving threat detection speed. Delivered high-throughput Node.js microservices on AWS Lambda and DynamoDB with fine-grained IAM policies. Optimised Lambda concurrency and execution-context reuse to keep latency down under JWT-authenticated traffic. Introduced Jest and Supertest tests under a TDD approach, raising code coverage and reducing production regressions. Established Pact contract tests to stabilise distributed service boundaries. Hardened service security by adding threat modelling and automated dependency scanning to CI/CD pipelines, and by building secure default patterns for OAuth 2.0 and JWT identity flows. Profiled workloads with AWS X-Ray and tuned DynamoDB GSI/LSI performance. Scaled throughput through request batching and SQS-driven asynchronous processing. Implemented structured logging, distributed tracing and New Relic custom metrics to support incident response, and built internal tooling integrations with Node.js on AWS. Built AI agents with PydanticAI, OpenAI Agents SDK, LangChain, LangSmith, Gradio and related tools to automate and control workflows and DevOps tasks, alongside Lambda functions and state machine workflows.",
+                "description": "Architected AI-assisted security workflows that used vector embeddings to surface anomalies in high-throughput identity logs, improving threat detection speed. Delivered high-throughput Node.js microservices on AWS Lambda and DynamoDB with fine-grained IAM policies. Optimised Lambda concurrency and execution-context reuse to keep latency down under JWT-authenticated traffic. Introduced Jest and Supertest tests under a TDD approach, raising code coverage and reducing production regressions. Established Pact contract tests to stabilise distributed service boundaries. Hardened service security by adding threat modelling and automated dependency scanning to CI/CD pipelines, and by building secure default patterns for OAuth 2.0 and JWT identity flows. Profiled workloads with AWS X-Ray and tuned DynamoDB GSI/LSI performance. Scaled throughput through request batching and SQS-driven asynchronous processing. Implemented structured logging, distributed tracing and New Relic custom metrics to support incident response, and built internal tooling integrations with Node.js on AWS. Designed experimental AI-assisted DevOps workflow integrations alongside Lambda functions and state-machine workflows; this work is retained as an engineering capability rather than a claim of a deployed agent platform.",
                 "endDate": "2026-01"
               },
               {
@@ -381,7 +381,7 @@
                   "JWT",
                   "Payments"
                 ],
-                "description": "Engineered a horizontally scalable GraphQL layer with Apollo Server on Node.js and Lambda. Optimised data fetching for high-throughput daily transactions using DataLoader batching and Redis caching. Developed payment pipelines with Stripe and Adyen, implementing controls aligned with PCI DSS Level 1 requirements, idempotency keys and webhook retry policies to maintain transaction integrity. Secured payment flows with JWT and OAuth 2.0. Implemented fault tolerance with circuit breakers, bulkheads and dead-letter queues to maintain platform stability under heavy load, using AWS Lambda, SQS, SNS and S3. Implemented monitoring with AWS CloudWatch, X-Ray and custom dashboards, and configured alerting for incident response and proactive issue detection. Mentored 6+ engineers on distributed systems, payment processing and system design, and conducted 40+ technical interviews. Improved deployment velocity to support 5+ releases daily through CI/CD automation, feature flags and disaster recovery drills. Used Terraform and CloudFormation to replicate systems and define failure strategies, replacing legacy services with AWS SQS, SNS and Lambda. Designed and built a new frontend interface for Shell's internal tooling, ordering and management system using Next.js, React, TypeScript and supporting frontend libraries.",
+                "description": "Engineered a horizontally scalable GraphQL layer with Apollo Server on Node.js and Lambda. Optimised data fetching for high-throughput daily transactions using DataLoader batching and Redis caching. Developed payment pipelines with Stripe and Adyen, implementing payment processing controls aligned with applicable PCI DSS requirements, idempotency keys and webhook retry policies to maintain transaction integrity. Secured payment flows with JWT and OAuth 2.0. Implemented fault tolerance with circuit breakers, bulkheads and dead-letter queues to maintain platform stability under heavy load, using AWS Lambda, SQS, SNS and S3. Implemented monitoring with AWS CloudWatch, X-Ray and custom dashboards, and configured alerting for incident response and proactive issue detection. Mentored 6+ engineers on distributed systems, payment processing and system design, and conducted 40+ technical interviews. Improved deployment velocity to support 5+ releases daily through CI/CD automation, feature flags and disaster recovery drills. Used Terraform and CloudFormation to replicate systems and define failure strategies, replacing legacy services with AWS SQS, SNS and Lambda. Designed and built a new frontend interface for Shell's internal tooling, ordering and management system using Next.js, React, TypeScript and supporting frontend libraries.",
                 "endDate": "2023-02"
               },
               {
@@ -443,7 +443,7 @@
                   "POS",
                   "PostgreSQL"
                 ],
-                "description": "Orchestrated integrations between web ordering, POS systems (NCR/MICROS) and loyalty platforms. Established API boundaries and Pact contract tests to prevent drift between microservices. Designed multi-tenant AWS Lambda services secured with OAuth 2.0 and JWT to support PCI DSS Level 1 compliance requirements for high-availability food-ordering infrastructure. Designed PostgreSQL and DynamoDB schemas to meet sub-50ms p95 latency targets and implemented multi-layer caching with Redis and CloudFront. Coordinated technical delivery across global teams in a high-release-velocity environment delivering 50+ features monthly, with a focus on stability. Mentored 6 engineers on distributed systems and payment processing and served as a key technical interviewer. Tuned Lambda resource allocation and cold starts to reduce execution time and infrastructure cost. Architected and built AWS Lambda infrastructure with Terraform and CloudFormation for the web ordering system and internal tools, and replaced legacy services with SQS, SNS and Lambda to improve availability and scalability. Designed and built modern frontends with Next.js and React for advertising and data collection, using supporting frontend libraries and frameworks.",
+                "description": "Orchestrated integrations between web ordering, POS systems (NCR/MICROS) and loyalty platforms. Established API boundaries and Pact contract tests to prevent drift between microservices. Designed multi-tenant AWS Lambda services secured with OAuth 2.0 and JWT to support applicable PCI DSS requirements for high-availability food-ordering infrastructure. Designed PostgreSQL and DynamoDB schemas to meet sub-50ms p95 latency targets and implemented multi-layer caching with Redis and CloudFront. Coordinated technical delivery across global teams in a high-release-velocity environment delivering 50+ features monthly, with a focus on stability. Mentored 6 engineers on distributed systems and payment processing and served as a key technical interviewer. Tuned Lambda resource allocation and cold starts to reduce execution time and infrastructure cost. Architected and built AWS Lambda infrastructure with Terraform and CloudFormation for the web ordering system and internal tools, and replaced legacy services with SQS, SNS and Lambda to improve availability and scalability. Designed and built modern frontends with Next.js and React for advertising and data collection, using supporting frontend libraries and frameworks.",
                 "endDate": "2020-11"
               },
               {
@@ -480,7 +480,7 @@
                   "AWS",
                   "CMS"
                 ],
-                "description": "Built a custom React CMS on Node.js and serverless infrastructure, enabling content teams to orchestrate and distribute VR assets across channels with zero downtime. Designed a scalable, component-driven UI architecture with Storybook and design tokens to speed up iterative feature delivery. Managed data pipelines for high-frequency content updates, maintaining schema stability and zero-downtime deployments. Architected CI/CD pipelines with Terraform (Infrastructure as Code), reducing deployment cycles from hours to minutes and enabling 16x faster shipping frequency. Improved asset delivery and page performance by cutting load times through code splitting and caching. Established a testing culture with Jest and Supertest, improving coverage and catching the majority of regressions in CI.",
+                "description": "Built a custom React CMS on Node.js and serverless infrastructure, enabling content teams to orchestrate and distribute VR assets across channels with zero downtime. Designed a scalable, component-driven UI architecture with Storybook and design tokens to speed up iterative feature delivery. Managed data pipelines for high-frequency content updates, maintaining schema stability and zero-downtime deployments. Architected CI/CD pipelines with Terraform (Infrastructure as Code), reducing deployment cycles from hours to minutes and enabling significantly faster shipping frequency. Improved asset delivery and page performance by cutting load times through code splitting and caching. Established a testing culture with Jest and Supertest, improving coverage and catching the majority of regressions in CI.",
                 "endDate": "2018-12"
               },
               {
@@ -500,7 +500,7 @@
                   "Docker",
                   "Payments"
                 ],
-                "description": "Architected a decoupled microservices platform with Node.js and Koa, defining service boundaries through OpenAPI/Swagger 3.0 for strict contract enforcement. Managed polyglot persistence across PostgreSQL, MongoDB and Redis, delivering high availability and sub-50ms latency for a large user base. Integrated Stripe for high-volume billing with idempotency and error handling, maintaining PCI compliance requirements. Introduced contract and automated tests to stabilise critical financial and counselling data flows. Containerised the platform with Docker and modernised infrastructure with Terraform, reducing deployment overhead and improving environment consistency. Investigated and resolved systemic latency issues, reducing execution times and cloud infrastructure costs.",
+                "description": "Architected a decoupled microservices platform with Node.js and Koa, defining service boundaries through OpenAPI/Swagger 3.0 for strict contract enforcement. Managed polyglot persistence across PostgreSQL, MongoDB and Redis, delivering high availability and sub-50ms latency for a large user base. Integrated Stripe for high-volume billing with idempotency and error handling, meeting applicable PCI DSS requirements. Introduced contract and automated tests to stabilise critical financial and counselling data flows. Containerised the platform with Docker and modernised infrastructure with Terraform, reducing deployment overhead and improving environment consistency. Investigated and resolved systemic latency issues, reducing execution times and cloud infrastructure costs.",
                 "endDate": "2017-11"
               },
               {
@@ -925,8 +925,9 @@
                 <h3>Payments &amp; Security</h3>
               </header>
               <p>
-                Payment infrastructure, Stripe, Adyen, PCI DSS controls,
-                authentication, IAM, OAuth 2.0, JWT and secure system design.
+                Payment infrastructure, Stripe, Adyen, payment controls
+                aligned with PCI DSS, authentication, IAM, OAuth 2.0, JWT and
+                secure system design.
               </p>
             </article>
           </div>
@@ -1040,29 +1041,11 @@
                 <li>GraphQL</li>
                 <li>FastAPI</li>
                 <li>Microservices</li>
-                <li>Event-driven systems</li>
                 <li>API architecture</li>
               </ul>
             </div>
             <div class="tech-category">
-              <h3>Cloud &amp; Infrastructure</h3>
-              <ul class="tech-list">
-                <li>AWS</li>
-                <li>Lambda</li>
-                <li>API Gateway</li>
-                <li>SQS</li>
-                <li>SNS</li>
-                <li>DynamoDB</li>
-                <li>Docker</li>
-                <li>Linux</li>
-                <li>CI/CD</li>
-                <li>Terraform</li>
-                <li>CloudFormation</li>
-                <li>Infrastructure as Code</li>
-              </ul>
-            </div>
-            <div class="tech-category">
-              <h3>AI Engineering</h3>
+              <h3>AI Technologies</h3>
               <ul class="tech-list">
                 <li>OpenAI API</li>
                 <li>OpenAI Agents SDK</li>
@@ -1070,16 +1053,28 @@
                 <li>LangChain</li>
                 <li>LangSmith</li>
                 <li>Gradio</li>
-                <li>LLM applications</li>
-                <li>AI agents</li>
-                <li>Structured outputs</li>
-                <li>Tool orchestration</li>
-                <li>Evaluation</li>
-                <li>AI workflows</li>
+                <li>FastAPI</li>
               </ul>
             </div>
             <div class="tech-category">
-              <h3>Data &amp; Databases</h3>
+              <h3>AWS Compute &amp; Serverless</h3>
+              <ul class="tech-list">
+                <li>AWS</li>
+                <li>Lambda</li>
+                <li>API Gateway</li>
+                <li>Serverless</li>
+              </ul>
+            </div>
+            <div class="tech-category">
+              <h3>Messaging &amp; Events</h3>
+              <ul class="tech-list">
+                <li>SQS</li>
+                <li>SNS</li>
+                <li>Event-driven systems</li>
+              </ul>
+            </div>
+            <div class="tech-category">
+              <h3>Storage &amp; Databases</h3>
               <ul class="tech-list">
                 <li>PostgreSQL</li>
                 <li>MongoDB</li>
@@ -1087,20 +1082,46 @@
                 <li>Elasticsearch</li>
                 <li>DynamoDB</li>
                 <li>MySQL</li>
+                <li>S3</li>
               </ul>
             </div>
             <div class="tech-category">
-              <h3>Security &amp; Payments</h3>
+              <h3>Security &amp; Key Management</h3>
               <ul class="tech-list">
                 <li>OAuth 2.0</li>
                 <li>JWT</li>
                 <li>IAM</li>
                 <li>SSO</li>
-                <li>PCI DSS</li>
-                <li>Stripe</li>
-                <li>Adyen</li>
+                <li>KMS</li>
                 <li>Encryption</li>
                 <li>Threat modelling</li>
+                <li>PCI DSS controls</li>
+              </ul>
+            </div>
+            <div class="tech-category">
+              <h3>Payments</h3>
+              <ul class="tech-list">
+                <li>Stripe</li>
+                <li>Adyen</li>
+              </ul>
+            </div>
+            <div class="tech-category">
+              <h3>Monitoring &amp; Observability</h3>
+              <ul class="tech-list">
+                <li>CloudWatch</li>
+                <li>X-Ray</li>
+                <li>New Relic</li>
+              </ul>
+            </div>
+            <div class="tech-category">
+              <h3>Infrastructure &amp; Delivery</h3>
+              <ul class="tech-list">
+                <li>Docker</li>
+                <li>Linux</li>
+                <li>CI/CD</li>
+                <li>Terraform</li>
+                <li>CloudFormation</li>
+                <li>Infrastructure as Code</li>
               </ul>
             </div>
             <div class="tech-category">
@@ -1166,29 +1187,56 @@
                       <i class="fas fa-rocket" aria-hidden="true"></i>
                       <span>
                         Lead the technical direction of a payment services gateway built
-                        around a high-security Rust REST API, with SDKs for Rust, TypeScript
-                        and Node.js and a sandbox for integration testing.
+                        around a high-security Rust REST API, with official SDKs for eight
+                        server languages plus web, mobile and Terraform integrations sharing
+                        a single canonical payments contract, and a deterministic sandbox
+                        for integration testing.
                       </span>
                     </li>
                     <li>
                       <i class="fas fa-layer-group" aria-hidden="true"></i>
                       <span>
-                        Designed the platform around transaction integrity: Hydra Ephemeral
-                        Channel Encryption derives a per-request AES-256-GCM key via
-                        HKDF-SHA256 and uses HMAC-SHA256 to bind each API call to its exact
-                        request path and timestamp.
+                        Designed Hydra Ephemeral Channel Encryption (HECE): HKDF-SHA256
+                        derives separate per-request AES-256-GCM and HMAC-SHA256 keys, and
+                        the HMAC authenticates the HTTP method, canonical request path,
+                        sorted query parameters, timestamp and body digest, enforced with a
+                        five-minute freshness window and a PostgreSQL single-use request-ID
+                        replay cache.
                       </span>
                     </li>
                     <li>
                       <i class="fas fa-shield-alt" aria-hidden="true"></i>
                       <span>
-                        Built a hybrid AI/ML model that scores every transaction in real
-                        time, with a review queue, threshold controls and online feedback
-                        learning to reduce fraud across multiple risk dimensions.
+                        Engineered transaction integrity across the payment lifecycle: an
+                        eleven-state payment state machine with authorise, capture and
+                        refund commands, a PostgreSQL-authoritative idempotency store with
+                        lease-based claims and replay windows, and a double-entry ledger
+                        with confirmation-gated reconciliation.
                       </span>
                     </li>
                     <li>
                       <i class="fas fa-tachometer-alt" aria-hidden="true"></i>
+                      <span>
+                        Built a PostgreSQL-outbox webhook pipeline with HMAC-SHA256 event
+                        signatures and dual-secret rotation, exponential backoff retries
+                        with dead-lettering and a per-endpoint circuit breaker, alongside
+                        SSRF-hardened egress with DNS pinning and private-range blocking.
+                      </span>
+                    </li>
+                    <li>
+                      <i class="fas fa-vial" aria-hidden="true"></i>
+                      <span>
+                        Built a hybrid ML scoring model that combines logistic regression
+                        with a statistical anomaly layer across twenty risk features, with
+                        multi-tier thresholds, a manual review queue and confidence-weighted
+                        feedback updates to model coefficients; scores run as advisory
+                        signals on the live transaction path, with no batch retraining
+                        pipeline, and precision and recall are tracked in an admin
+                        dashboard.
+                      </span>
+                    </li>
+                    <li>
+                      <i class="fas fa-robot" aria-hidden="true"></i>
                       <span>
                         Own the full-stack product, including a Next.js and React frontend
                         with animated dashboards, a workbench, and audit and security logs.
@@ -1197,20 +1245,20 @@
                       </span>
                     </li>
                     <li>
-                      <i class="fas fa-vial" aria-hidden="true"></i>
+                      <i class="fas fa-cogs" aria-hidden="true"></i>
                       <span>
-                        Built and deployed production agents for social integrations,
-                        customer support, sales and security, including agents that mock
-                        transactional flows to improve and develop user integrations.
-                      </span>
-                    </li>
-                    <li>
-                      <i class="fas fa-robot" aria-hidden="true"></i>
-                      <span>
-                        Developed agentic workflows for automated technical design reviews,
-                        using LLMs for context-aware code reasoning and architectural
-                        consistency checks with PydanticAI, OpenAI Agents SDK, LangChain,
-                        LangSmith, Gradio and FastAPI.
+                        Architected agent-oriented workflows for support, sales and security
+                        with structured tool integration, context handling and human
+                        approval paths (the original runtime and routing integrations were
+                        later removed, and no autonomous-agent service runs in the current
+                        production architecture), designed prompt-driven AI code-review
+                        workflows that coordinate parallel review agents for anti-pattern,
+                        architecture, performance and security analysis, and run a nine-job
+                        GitHub Actions CI covering formatting, linting, contract and OpenAPI
+                        parity, migration isolation, dependency auditing and sandbox smoke
+                        tests, with release workflows gated by protected environments,
+                        Prometheus metrics with alert rules, and rehearsed backup and
+                        restore drills.
                       </span>
                     </li>
                   </ul>
@@ -1296,10 +1344,10 @@
                     <li>
                       <i class="fas fa-vial" aria-hidden="true"></i>
                       <span>
-                        Built AI agents with PydanticAI, OpenAI Agents SDK, LangChain,
-                        LangSmith, Gradio and related tools to automate and control
-                        workflows and DevOps tasks, alongside Lambda functions and state
-                        machine workflows.
+                        Designed experimental AI-assisted DevOps workflow integrations
+                        alongside Lambda functions and state-machine workflows; this work is
+                        retained as an engineering capability rather than a claim of a
+                        deployed agent platform.
                       </span>
                     </li>
                   </ul>
@@ -1425,9 +1473,10 @@
                       <i class="fas fa-credit-card" aria-hidden="true"></i>
                       <span>
                         Developed payment pipelines with Stripe and Adyen, implementing
-                        controls aligned with PCI DSS Level 1 requirements, idempotency keys
-                        and webhook retry policies to maintain transaction integrity.
-                        Secured payment flows with JWT and OAuth 2.0.
+                        payment processing controls aligned with applicable PCI DSS
+                        requirements, idempotency keys and webhook retry policies to
+                        maintain transaction integrity. Secured payment flows with JWT and
+                        OAuth 2.0.
                       </span>
                     </li>
                     <li>
@@ -1666,8 +1715,8 @@
                       <i class="fas fa-shield-alt" aria-hidden="true"></i>
                       <span>
                         Designed multi-tenant AWS Lambda services secured with OAuth 2.0 and
-                        JWT to support PCI DSS Level 1 compliance requirements for
-                        high-availability food-ordering infrastructure.
+                        JWT to support applicable PCI DSS requirements for high-availability
+                        food-ordering infrastructure.
                       </span>
                     </li>
                     <li>
@@ -1839,8 +1888,8 @@
                       <i class="fas fa-sync-alt" aria-hidden="true"></i>
                       <span>
                         Architected CI/CD pipelines with Terraform (Infrastructure as Code),
-                        reducing deployment cycles from hours to minutes and enabling 16x
-                        faster shipping frequency.
+                        reducing deployment cycles from hours to minutes and enabling
+                        significantly faster shipping frequency.
                       </span>
                     </li>
                     <li>
@@ -1906,7 +1955,7 @@
                       <i class="fas fa-credit-card" aria-hidden="true"></i>
                       <span>
                         Integrated Stripe for high-volume billing with idempotency and error
-                        handling, maintaining PCI compliance requirements.
+                        handling, meeting applicable PCI DSS requirements.
                       </span>
                     </li>
                     <li>

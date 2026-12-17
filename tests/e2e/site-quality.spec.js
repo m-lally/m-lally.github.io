@@ -15,14 +15,14 @@ test.describe("static readability and accessibility", () => {
     await expect(page.locator(".experience-entry h3")).toHaveCount(16);
     await expect(page.locator(".experience-entry h4")).toHaveCount(16);
     await expect(page.locator(".experience-entry time")).toHaveCount(31);
-    await expect(page.locator(".job-bullets li")).toHaveCount(99);
+    await expect(page.locator(".job-bullets li")).toHaveCount(100);
     await expect(
       page.getByRole("heading", {
         level: 2,
         name: "Technical Skills & Engineering Expertise"
       })
     ).toBeVisible();
-    await expect(page.locator(".tech-category")).toHaveCount(8);
+    await expect(page.locator(".tech-category")).toHaveCount(12);
     await expect(
       page.locator('a[href="cv/cv.pdf?v=20260330-5"]')
     ).toHaveCount(2);
