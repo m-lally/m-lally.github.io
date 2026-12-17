@@ -29,7 +29,37 @@
     <link
       href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Saira+Condensed:wght@500&display=swap"
       rel="stylesheet"
+      media="print"
+      onload="this.media='all'"
     />
+    <style>
+      /* Font Awesome ships font-display: block; swap shows fallback glyphs
+         immediately and avoids invisible-icon waits. Same URLs as its CSS. */
+      @font-face {
+        font-family: "Font Awesome 6 Free";
+        font-style: normal;
+        font-weight: 900;
+        font-display: swap;
+        src: url("https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/webfonts/fa-solid-900.woff2")
+          format("woff2");
+      }
+      @font-face {
+        font-family: "Font Awesome 6 Free";
+        font-style: normal;
+        font-weight: 400;
+        font-display: swap;
+        src: url("https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/webfonts/fa-regular-400.woff2")
+          format("woff2");
+      }
+      @font-face {
+        font-family: "Font Awesome 6 Brands";
+        font-style: normal;
+        font-weight: 400;
+        font-display: swap;
+        src: url("https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/webfonts/fa-brands-400.woff2")
+          format("woff2");
+      }
+    </style>
     <title>Marc Lally — Senior Full Stack / Platform Engineer</title>
     <meta
       name="description"
@@ -109,7 +139,7 @@
       name="twitter:image:alt"
       content="Marc Lally — Senior Full Stack / Platform Engineer"
     />
-    <link href="./index.css" rel="stylesheet" />
+    <link href="./index.css?v=20261217-1" rel="stylesheet" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",

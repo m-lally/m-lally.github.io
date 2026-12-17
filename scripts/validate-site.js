@@ -708,7 +708,7 @@ function validateAccessibilityAndAssets(html, profile) {
   assert(fontLinks.length === 1, "Google Fonts must be loaded once from HTML.");
   const stylesheets = links.filter((link) => link.rel === "stylesheet");
   assert(
-    stylesheets.some((link) => (link.href || "").endsWith("index.css")),
+    stylesheets.some((link) => (link.href || "").includes("index.css")),
     "index.css must be linked as the stylesheet."
   );
 

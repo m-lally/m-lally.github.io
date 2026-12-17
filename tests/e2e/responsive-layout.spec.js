@@ -43,6 +43,9 @@ async function prepareForSnapshot(page) {
     content:
       "*{animation:none !important;transition:none !important;caret-color:transparent !important;}"
   });
+  // Web fonts load asynchronously; let pending stylesheet/font requests settle
+  // before waiting on the font set.
+  await page.waitForLoadState("networkidle");
   await page.evaluate(() =>
     document.fonts ? document.fonts.ready : Promise.resolve()
   );
