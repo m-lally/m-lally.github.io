@@ -672,7 +672,7 @@ function validateVisibleContent(html, profile) {
   );
   profile.currentInterests.areas.forEach((area) =>
     assert(
-      interestsText.includes(`Interest area: ${area}`),
+      interestsText.includes(area),
       `Interest area is missing: ${area}`
     )
   );
@@ -788,11 +788,11 @@ function validateAiFiles(profile) {
     "Peer-to-peer networking must remain separate from established skills."
   );
   assert(
-    llms.includes("Interest area: Peer-to-peer Networking"),
+    llms.includes("Peer-to-peer Networking"),
     "llms.txt must list peer-to-peer networking as a current interest area."
   );
   assert(
-    llmsFull.includes("Interest area: Peer-to-peer Networking"),
+    llmsFull.includes("Peer-to-peer Networking"),
     "llms-full.txt must list peer-to-peer networking as a current interest area."
   );
 

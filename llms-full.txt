@@ -1,6 +1,6 @@
 # Marc Lally — Senior Full Stack / Platform Engineer
 
-> Senior Full Stack / Platform Engineer specialising in TypeScript, Node.js, React, AWS, distributed systems and applied AI. Design, architecture and production delivery across the full stack.
+> Senior Full Stack / Platform Engineer specialising in TypeScript, Node.js, React, AWS, serverless architecture, distributed systems and applied AI. Design, architecture and production delivery across the full stack.
 
 ## Contact
 
@@ -28,7 +28,7 @@ TypeScript, Node.js, React, AWS, Distributed Systems, AI Engineering
 
 ### Full Stack Systems
 
-React, TypeScript, Node.js, REST and GraphQL APIs and modern web architecture — from component systems to service boundaries. I design cohesive full-stack systems that integrate user interfaces, business logic and data layers into maintainable, reliable platforms.
+React, TypeScript, Node.js, REST and GraphQL APIs and modern web architecture — from component systems to service boundaries. I design cohesive full-stack systems that integrate user interfaces, business logic, data layers and agentic workflows into maintainable, reliable platforms.
 
 ### Distributed Systems
 
@@ -40,7 +40,7 @@ AWS, Lambda, API Gateway, SQS, SNS, DynamoDB, infrastructure automation and serv
 
 ### AI Engineering
 
-AI agents, LLM workflows, tool orchestration, structured outputs, evaluation and production AI integrations.
+Agentic workflows with the OpenAI Agents SDK, state-machine orchestration, LLM workflows, tool orchestration, structured outputs, evaluation and production AI integrations.
 
 ### Payments & Security
 
@@ -56,7 +56,7 @@ Payment infrastructure, Stripe, Adyen, payment controls aligned with PCI DSS, au
 - **Frontend**: React, Next.js, JSX, Modern browser APIs, Component architecture
 - **Backend & APIs**: Node.js, REST, GraphQL, FastAPI, Microservices, API architecture
 - **AI Technologies**: OpenAI API, OpenAI Agents SDK, PydanticAI, LangChain, LangSmith, Gradio, FastAPI
-- **AWS Compute & Serverless**: AWS, Lambda, API Gateway, Serverless
+- **AWS Compute & Serverless**: AWS, Lambda, API Gateway, Serverless, AWS Step Functions
 - **Messaging & Events**: SQS, SNS, Event-driven systems
 - **Storage & Databases**: PostgreSQL, MongoDB, Redis, Elasticsearch, DynamoDB, MySQL, S3
 - **Security & Key Management**: OAuth 2.0, JWT, IAM, SSO, KMS, Encryption, Threat modelling, PCI DSS controls
@@ -80,11 +80,11 @@ I translate business requirements into coherent technical direction: clear servi
 
 I build AI systems as software systems.
 
-AI agents, LLM orchestration and tool calling are production subsystems like any other. I design agent workflows with the same discipline I apply to payment and identity systems — structured outputs, evaluation, observability, security and reliable integration with the systems around them.
+AI agents, LLM orchestration and tool calling are production subsystems like any other. I design agentic workflows with the OpenAI Agents SDK and orchestrate multi-step processes as explicit state machines, applying the same discipline I use for payment and identity systems — structured outputs, evaluation, observability, security and reliable integration with the systems around them.
 
 My advantage is combining AI with software architecture, distributed systems and production engineering. The model is a component; the system is what I build.
 
-- AI agents and multi-step workflows
+- Agentic workflows and multi-step state machines
 - LLM orchestration and tool calling
 - Structured outputs and validation
 - Evaluation and regression testing
@@ -159,10 +159,11 @@ Tech: Node.js, React, Serverless, TypeScript, AWS, GraphQL, DynamoDB, OAuth 2.0,
 
 **Senior Full Stack Engineer / Tech Lead**
 
-Tech: Node.js, Next.js, Vue.js, React, AWS, Serverless, OAuth 2.0, JWT, Payments
+Tech: Node.js, Next.js, Vue.js, React, AWS, AWS Step Functions, Serverless, OAuth 2.0, JWT, Payments
 
 - Directed technical delivery for high-visibility Next.js and Vue.js applications. Defined API contracts and schema governance to support large user sessions without architectural sprawl, and built a Node.js serverless API for multiple frontends.
 - Built and managed AWS infrastructure with Terraform, deploying Node.js serverless backends through automated GitHub Actions CI/CD pipelines.
+- Architected serverless workflows with AWS Step Functions, authoring state machines in Amazon States Language (ASL) to orchestrate multi-step backend processes.
 - Raised engineering standards by introducing ESLint and Prettier, trunk-based development and peer code review, and mentored senior engineers on system design and performance profiling.
 - Implemented observability and alerting, then analysed performance metrics to remove bottlenecks and improve system throughput.
 - Resolved critical development defects through root-cause analysis and established post-mortems to turn failures into long-term system improvements.
@@ -187,14 +188,14 @@ Tech: GraphQL, Next.js, Node.js, TypeScript, TDD, DV360
 
 **Senior Full Stack Engineer / Tech Lead**
 
-Tech: Node.js, Serverless, AWS, OAuth 2.0, JWT, Payments, POS, PostgreSQL
+Tech: Node.js, Serverless, AWS, AWS Step Functions, OAuth 2.0, JWT, Payments, POS, PostgreSQL
 
 - Orchestrated integrations between web ordering, POS systems (NCR/MICROS) and loyalty platforms. Established API boundaries and Pact contract tests to prevent drift between microservices.
 - Designed multi-tenant AWS Lambda services secured with OAuth 2.0 and JWT to support applicable PCI DSS requirements for high-availability food-ordering infrastructure.
 - Designed PostgreSQL and DynamoDB schemas to meet sub-50ms p95 latency targets and implemented multi-layer caching with Redis and CloudFront.
 - Coordinated technical delivery across global teams in a high-release-velocity environment delivering 50+ features monthly, with a focus on stability.
 - Mentored 6 engineers on distributed systems and payment processing and served as a key technical interviewer.
-- Tuned Lambda resource allocation and cold starts to reduce execution time and infrastructure cost. Architected and built AWS Lambda infrastructure with Terraform and CloudFormation for the web ordering system and internal tools, and replaced legacy services with SQS, SNS and Lambda to improve availability and scalability.
+- Tuned Lambda resource allocation and cold starts to reduce execution time and infrastructure cost. Architected and built AWS Lambda infrastructure with Terraform and CloudFormation for the web ordering system and internal tools, replaced legacy services with SQS, SNS and Lambda to improve availability and scalability, and orchestrated serverless workflows with AWS Step Functions state machines defined in Amazon States Language (ASL).
 - Designed and built modern frontends with Next.js and React for advertising and data collection, using supporting frontend libraries and frameworks.
 
 ### Preqin — February 2019 - November 2019
@@ -326,9 +327,10 @@ Tech: Web Apps, Security, Reliability, SDLC
 
 ## Currently interested in
 
-I am interested in building reliable, distributed systems that prioritise resilience and scalability. My current focus is peer-to-peer networking, distributed architectures and applied AI platforms designed for production readiness.
+I am interested in building reliable, distributed systems that prioritise resilience and scalability. My current focus is peer-to-peer networking, distributed architectures, serverless architecture and applied AI platforms designed for production readiness.
 
-- Interest area: Peer-to-peer Networking
+- Peer-to-peer Networking
+- Serverless Architecture & State Machines
 - Role: Senior / Staff Full Stack Engineering
 - Role: Platform Engineering
 - Role: Node.js / TypeScript Engineering

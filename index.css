@@ -1272,6 +1272,11 @@ h3.section-title {
   font-size: 0.9rem;
   font-weight: 800;
 }
+.interest-tag i {
+  margin-right: 8px;
+  color: #51d6c4;
+  font-size: 0.85em;
+}
 
 .interest-locations {
   display: flex;

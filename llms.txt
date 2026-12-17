@@ -1,6 +1,6 @@
 # Marc Lally — Senior Full Stack / Platform Engineer
 
-> Senior Full Stack / Platform Engineer specialising in TypeScript, Node.js, React, AWS, distributed systems and applied AI. Design, architecture and production delivery across the full stack.
+> Senior Full Stack / Platform Engineer specialising in TypeScript, Node.js, React, AWS, serverless architecture, distributed systems and applied AI. Design, architecture and production delivery across the full stack.
 
 ## Profile
 
@@ -30,9 +30,10 @@ TypeScript, Node.js, React, AWS, Distributed Systems, AI Engineering
 
 ## Currently interested in
 
-I am interested in building reliable, distributed systems that prioritise resilience and scalability. My current focus is peer-to-peer networking, distributed architectures and applied AI platforms designed for production readiness.
+I am interested in building reliable, distributed systems that prioritise resilience and scalability. My current focus is peer-to-peer networking, distributed architectures, serverless architecture and applied AI platforms designed for production readiness.
 
-- Interest area: Peer-to-peer Networking
+- Peer-to-peer Networking
+- Serverless Architecture & State Machines
 - Role: Senior / Staff Full Stack Engineering
 - Role: Platform Engineering
 - Role: Node.js / TypeScript Engineering

@@ -38,7 +38,7 @@ test("profile retains the complete 16-employer employment history and achievemen
         count + entry.roles.reduce((total, role) => total + role.highlights.length, 0),
       0
     ),
-    100
+    101
   );
 });
 
