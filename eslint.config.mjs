@@ -14,6 +14,10 @@ export default defineConfig([
   },
   {
     files: ["playwright.config.js", "tests/**/*.js"],
+    languageOptions: { globals: { ...globals.browser, ...globals.node } },
+  },
+  {
+    files: ["scripts/**/*.js", "generate-pdf.js"],
     languageOptions: { globals: globals.node },
   },
 ]);

@@ -5,7 +5,6 @@
 
 const { chromium } = require('@playwright/test');
 const path = require('path');
-const fs = require('fs');
 
 /**
  * Automates the PDF generation process.

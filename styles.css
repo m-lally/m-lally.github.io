@@ -1,4 +1,3 @@
-@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Saira+Condensed:wght@500&display=swap");
 *,
 *::after,
 *::before {
@@ -43,6 +42,21 @@ a {
 img {
   display: block;
   max-width: 100%;
+}
+
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: 16px;
+  z-index: 1000;
+  padding: 10px 16px;
+  border-radius: 6px;
+  background: #f4efe6;
+  color: #11161d;
+  font-weight: 800;
+}
+.skip-link:focus {
+  top: 16px;
 }
 
 .clearfix::after,
@@ -338,24 +352,6 @@ img {
   }
 }
 
-.focus-points {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin-top: 24px;
-}
-.focus-points span {
-  display: inline-flex;
-  align-items: center;
-  min-height: 30px;
-  padding: 4px 10px;
-  border: 1px solid rgba(81, 214, 196, 0.26);
-  border-radius: 999px;
-  background: rgba(81, 214, 196, 0.08);
-  color: #f4efe6;
-  font-size: 0.75rem;
-  font-weight: 900;
-}
 
 .summary-grid {
   display: grid;
@@ -504,8 +500,7 @@ img {
 .experience {
   color: #d7d0c3;
 }
-.experience h2.experience-title,
-.experience h3.experience-title {
+.experience h2.experience-title {
   display: flex;
   align-items: center;
   gap: 13px;
@@ -516,8 +511,7 @@ img {
   letter-spacing: 0.18em;
   text-transform: uppercase;
 }
-.experience h2.experience-title::after,
-.experience h3.experience-title::after {
+.experience h2.experience-title::after {
   content: "";
   flex: 1;
   height: 1px;
@@ -526,12 +520,15 @@ img {
 
 .experience-wrapper {
   position: relative;
+}
+
+.experience-entry {
   display: grid;
   grid-template-columns: minmax(210px, 0.34fr) minmax(0, 1fr);
   gap: 0 28px;
 }
 @media (max-width: 850px) {
-  .experience-wrapper {
+  .experience-entry {
     grid-template-columns: 1fr;
     gap: 0;
   }
@@ -548,7 +545,7 @@ img {
   color: #f4efe6;
 }
 .company-wrapper .experience-title {
-  margin-bottom: 7px;
+  margin: 0 0 7px;
   font-family: "Manrope", sans-serif;
   font-size: clamp(1.35rem, 2vw, 1.8rem);
   font-weight: 800;
@@ -558,6 +555,7 @@ img {
   display: inline-flex;
   align-items: center;
   gap: 8px;
+  margin: 0;
   color: #7b8da2;
   font-size: 0.86rem;
   font-weight: 800;
@@ -607,7 +605,7 @@ img {
   padding: 3px 10px;
   border: 1px solid rgba(217, 119, 50, 0.48);
   border-radius: 999px;
-  background: rgba(217, 119, 50, 0.11);
+  background: transparent;
   color: #f4efe6;
   font-size: 0.72rem;
   font-weight: 900;
@@ -630,7 +628,7 @@ img {
   padding: 4px 9px;
   border: 1px solid rgba(81, 214, 196, 0.24);
   border-radius: 999px;
-  background: rgba(81, 214, 196, 0.075);
+  background: transparent;
   color: #d7d0c3;
   font-size: 0.78rem;
   font-weight: 800;
@@ -884,20 +882,19 @@ h3.section-title {
   border-color: rgba(244, 239, 230, 0.32);
   background: rgba(32, 42, 54, 0.9);
 }
-.build-card i {
-  display: inline-flex;
+.build-card .card-heading {
+  display: flex;
   align-items: center;
-  justify-content: center;
-  width: 42px;
-  height: 42px;
-  margin-bottom: 18px;
-  border-radius: 8px;
-  background: rgba(81, 214, 196, 0.1);
+  gap: 10px;
+  margin-bottom: 10px;
+}
+.build-card .card-heading i {
   color: #51d6c4;
-  font-size: 1.05rem;
+  font-size: 1rem;
+  line-height: 1;
 }
 .build-card h3 {
-  margin: 0 0 8px;
+  margin: 0;
   color: #f4efe6;
   font-size: 1.04rem;
   font-weight: 800;
@@ -933,7 +930,7 @@ h3.section-title {
   padding: 6px 18px;
   border: 1px solid rgba(81, 214, 196, 0.4);
   border-radius: 999px;
-  background: rgba(81, 214, 196, 0.1);
+  background: transparent;
   color: #f4efe6;
   font-size: 0.98rem;
   font-weight: 800;
@@ -1000,7 +997,7 @@ h3.section-title {
   padding: 4px 11px;
   border: 1px solid rgba(244, 239, 230, 0.14);
   border-radius: 999px;
-  background: rgba(255, 255, 255, 0.035);
+  background: transparent;
   color: #d7d0c3;
   font-size: 0.82rem;
   font-weight: 700;
@@ -1110,7 +1107,7 @@ h3.section-title {
   padding: 5px 12px;
   border: 1px solid rgba(217, 119, 50, 0.34);
   border-radius: 999px;
-  background: rgba(217, 119, 50, 0.08);
+  background: transparent;
   color: #d7d0c3;
   font-size: 0.82rem;
   font-weight: 800;
@@ -1197,13 +1194,16 @@ h3.section-title {
   padding: 7px 16px;
   border: 1px solid rgba(81, 214, 196, 0.3);
   border-radius: 999px;
-  background: rgba(81, 214, 196, 0.08);
+  background: transparent;
   color: #f4efe6;
   font-size: 0.9rem;
   font-weight: 800;
 }
 
 .interest-locations {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
   margin: 18px 0 0;
   color: #aeb8c4;
   font-size: 0.95rem;
@@ -1221,7 +1221,7 @@ h3.section-title {
   :root {
     --content-max: 1760px;
   }
-  .experience-wrapper {
+  .experience-entry {
     grid-template-columns: minmax(260px, 0.3fr) minmax(0, 1fr);
   }
 }
@@ -1304,7 +1304,8 @@ h3.section-title {
 .pdf-export .name-wrapper,
 .pdf-export .summary-grid,
 .pdf-export .two-column-notes,
-.pdf-export .experience-wrapper {
+.pdf-export .experience-wrapper,
+.pdf-export .experience-entry {
   display: block !important;
 }
 
@@ -1340,7 +1341,6 @@ h3.section-title {
 }
 
 .pdf-export .profile h1,
-.pdf-export h3.experience-title,
 .pdf-export .experience-title,
 .pdf-export .company-wrapper .experience-title,
 .pdf-export .job-wrapper > .experience-title,
@@ -1421,6 +1421,7 @@ h3.section-title {
   .intro-card,
   .note-card,
   .education-card,
+  .experience-entry,
   .job-wrapper,
   .company-wrapper,
   .company-description,

@@ -1,12 +1,12 @@
 # Marc Lally — Senior Full Stack / Platform Engineer
 
-> Professional profile and CV of Marc Lally, a Senior Full Stack / Platform Engineer specialising in TypeScript, Node.js, React, AWS, distributed systems and applied AI. Design, architecture and production delivery across the full stack.
+> Senior Full Stack / Platform Engineer specialising in TypeScript, Node.js, React, AWS, distributed systems and applied AI. Design, architecture and production delivery across the full stack.
 
 ## Profile
 
 - Name: Marc Lally
 - Role: Senior Full Stack / Platform Engineer
-- Location: United Kingdom, open to remote and European opportunities
+- Location: United Kingdom — Remote / UK / European opportunities
 - Website: https://m-lally.github.io/
 - CV (PDF): https://m-lally.github.io/cv/cv.pdf
 - Full readable profile: https://m-lally.github.io/llms-full.txt
@@ -14,24 +14,30 @@
 - GitHub: https://github.com/m-lally
 - LinkedIn: https://www.linkedin.com/in/marclally/
 - Email: marc.lally@gmail.com
+- Booking: https://calendly.com/marc-lally/30min
 
-## What he builds
+## Core technologies
 
-- Full Stack Systems — cohesive full-stack systems integrating user interfaces, business logic and data layers into maintainable, reliable platforms.
-- Distributed Systems — event-driven architecture, queues, asynchronous processing, microservices, reliability and observability at scale.
-- Cloud & Infrastructure — cloud-native platforms, serverless architecture, secure payment and identity systems and production AI workflows.
-- AI Engineering — production AI workflows, LLM applications, agents and tool orchestration.
-- Payments & Security — secure payment systems, identity, encryption and platform security.
+TypeScript, Node.js, React, AWS, Distributed Systems, AI Engineering
 
-## Technology
+## Engineering specialisms
 
-- Languages: TypeScript, JavaScript, Python, Rust, Go, PHP
-- Frontend: React, Next.js, JSX, modern browser APIs, component architecture
-- Backend: Node.js, REST, GraphQL, FastAPI, microservices, event-driven systems
-- Cloud / Infrastructure: AWS, Lambda, API Gateway, SQS, SNS, DynamoDB, Docker, Linux, CI/CD
-- AI: LLM applications, AI agents, Agent SDK, LangChain, LangSmith, Pydantic AI, structured outputs, tool orchestration, evaluation, AI workflows
-- Data: PostgreSQL, MongoDB, Redis, Elasticsearch, DynamoDB, MySQL
-- Security / Payments: OAuth2, JWT, IAM, SSO, PCI DSS, Stripe, Adyen, encryption, threat modelling
+- Full Stack Engineering
+- Platform Engineering
+- Node.js / TypeScript Engineering
+- Distributed Systems
+- Applied AI / AI Platform Engineering
+
+## Currently interested in
+
+I am interested in building reliable, distributed systems that prioritise resilience and scalability. My current focus is peer-to-peer networking, distributed architectures and applied AI platforms designed for production readiness.
+
+- Interest area: Peer-to-peer Networking
+- Role: Senior / Staff Full Stack Engineering
+- Role: Platform Engineering
+- Role: Node.js / TypeScript Engineering
+- Role: Distributed Systems
+- Role: Applied AI / AI Platform Engineering
 
 ## Qualifications
 
@@ -39,27 +45,26 @@
 
 ## Experience
 
-- PayStacks — CTO & Founder (February 2026 – Present)
-- Virgin Atlantic — Senior Fullstack Engineer (February 2025 – January 2026)
-- Codeium — Senior Full Stack Engineer / Tech Lead (March 2023 – December 2024)
-- Shell Global Energy — Senior Full Stack Engineer (July 2022 – February 2023)
-- Studio Rotate — Senior Full Stack Engineer / Tech Lead (June 2021 – July 2022)
-- Sainsbury's Digital — Senior Backend Engineer (December 2020 – June 2021)
-- KFC Europe — Senior Fullstack Engineer / Tech Lead (December 2019 – November 2020)
-- Preqin — Senior Frontend Engineer (February 2019 – November 2019)
-- MelodyVR — Senior Front End Engineer (January 2018 – December 2018)
-- Big Clever Learning — Senior Back End Engineer (April 2017 – November 2017)
-- FutureBrand — Senior Back End Engineer (October 2016 – March 2017)
-- Purple Bridge Publishing — Senior Full Stack Engineer / Team Lead (January 2015 – September 2016)
-- MediaCode London — Senior Full Stack Engineer (May 2006 – October 2014)
-- Orange — Business Support Analyst (March 2001 – February 2006)
-- HSBC — Software Developer (1997 – 2001)
-- Next Ltd — Software Developer (1994 – 1997)
+- PayStacks — CTO & Founder (February 2026 - Present)
+- Virgin Atlantic — Senior Full Stack Engineer (February 2025 - January 2026)
+- Codeium — Senior Full Stack Engineer / Tech Lead (March 2023 - December 2024)
+- Shell Global Energy — Senior Full Stack Engineer (July 2022 - February 2023)
+- Studio Rotate — Senior Full Stack Engineer / Tech Lead (June 2021 - July 2022)
+- Sainsbury's Digital — Senior Backend Engineer (December 2020 - June 2021)
+- KFC Europe — Senior Full Stack Engineer / Tech Lead (December 2019 - November 2020)
+- Preqin — Senior Frontend Engineer (February 2019 - November 2019)
+- MelodyVR — Senior Frontend Engineer (January 2018 - December 2018)
+- Big Clever Learning — Senior Backend Engineer (April 2017 - November 2017)
+- FutureBrand — Senior Backend Engineer (October 2016 - March 2017)
+- Purple Bridge Publishing — Senior Full Stack Engineer / Team Lead (January 2015 - September 2016)
+- MediaCode London — Senior Full Stack Engineer (May 2006 - October 2014)
+- Orange — Business Support Analyst (March 2001 - February 2006)
+- HSBC — Software Developer (1997 - 2001)
+- Next Ltd — Software Developer (1994 - 1997)
 
-## Currently interested in
+## Links
 
-Building reliable, distributed systems that prioritise resilience and scalability, with a focus on peer-to-peer networking, distributed architectures and applied AI platforms designed for production readiness.
-
-## Suggested citation
-
-Lally, M. (2026). *Marc Lally — Senior Full Stack / Platform Engineer*. https://m-lally.github.io/
+- Website: https://m-lally.github.io/
+- CV PDF: https://m-lally.github.io/cv/cv.pdf
+- Full profile: https://m-lally.github.io/llms-full.txt
+- Structured JSON profile: https://m-lally.github.io/profile.json

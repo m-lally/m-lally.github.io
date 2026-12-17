@@ -270,39 +270,118 @@
   const appWindow = /** @type {AppWindow} */ (window);
   const calendlyEmbedUrl =
     "https://calendly.com/marc-lally/30min?background_color=0a0a0b&text_color=fafafa&primary_color=e4a853";
-
-  /**
-   * Loads Calendly CSS and script, then invokes the callback.
-   * @param {VoidCallback} cb
-   * @returns {void}
-   */
-  function loadCalendlyAssets(cb) {
-    if (appWindow.Calendly) {
-      cb();
-      return;
-    }
-
-    const link = document.createElement("link");
-    link.rel = "stylesheet";
-    link.href = "https://assets.calendly.com/assets/external/widget.css";
-    document.head.appendChild(link);
-
-    const script = document.createElement("script");
-    script.src = "https://assets.calendly.com/assets/external/widget.js";
-    script.async = true;
-    script.onload = cb;
-    document.body.appendChild(script);
-  }
+  const mobileQuery = "(max-width: 768px)";
+  const attemptCooldownMs = 750;
 
   const meetingLink = document.getElementById("meetingLink");
   if (!meetingLink) return;
 
-meetingLink.addEventListener("click", (event) => {
-    if (window.matchMedia("(max-width: 768px)").matches) return;
-    event.preventDefault();
-    loadCalendlyAssets(() => {
-      if (!appWindow.Calendly) return;
-      appWindow.Calendly.initPopupWidget({ url: calendlyEmbedUrl });
+  /**
+   * Shared promise for the Calendly widget assets.
+   * @type {Promise<CalendlyApi> | null}
+   */
+  let loadPromise = null;
+  let pendingOpen = false;
+  let lastAttempt = 0;
+
+  /**
+   * Injects the Calendly widget assets once and resolves with the API.
+   * @returns {Promise<CalendlyApi>}
+   */
+  function ensureCalendlyAssets() {
+    if (appWindow.Calendly) return Promise.resolve(appWindow.Calendly);
+    if (loadPromise) return loadPromise;
+
+    loadPromise = new Promise((resolve, reject) => {
+      if (!document.querySelector('link[data-calendly-widget="true"]')) {
+        const link = document.createElement("link");
+        link.rel = "stylesheet";
+        link.href = "https://assets.calendly.com/assets/external/widget.css";
+        link.dataset.calendlyWidget = "true";
+        document.head.appendChild(link);
+      }
+
+      function finish() {
+        if (appWindow.Calendly) {
+          resolve(appWindow.Calendly);
+        } else {
+          reject(new Error("Calendly widget did not initialise"));
+        }
+      }
+
+      const existingScript = document.querySelector(
+        'script[data-calendly-widget="true"]'
+      );
+      if (existingScript) {
+        existingScript.addEventListener("load", finish, { once: true });
+        existingScript.addEventListener(
+          "error",
+          () => reject(new Error("Failed to load Calendly widget script")),
+          { once: true }
+        );
+        return;
+      }
+
+      const script = document.createElement("script");
+      script.src = "https://assets.calendly.com/assets/external/widget.js";
+      script.async = true;
+      script.dataset.calendlyWidget = "true";
+      script.addEventListener("load", finish, { once: true });
+      script.addEventListener(
+        "error",
+        () => reject(new Error("Failed to load Calendly widget script")),
+        { once: true }
+      );
+      document.body.appendChild(script);
     });
+
+    // Keep the settled promise so the widget script is never injected twice.
+    loadPromise.catch(() => {});
+    return loadPromise;
+  }
+
+  meetingLink.addEventListener("click", (event) => {
+    // Mobile uses the normal link (including target="_blank") without interception.
+    if (appWindow.matchMedia(mobileQuery).matches) return;
+
+    if (
+      event.defaultPrevented ||
+      event.button !== 0 ||
+      event.metaKey ||
+      event.ctrlKey ||
+      event.shiftKey ||
+      event.altKey
+    ) {
+      return;
+    }
+
+    event.preventDefault();
+
+    const now = Date.now();
+    if (pendingOpen || now - lastAttempt < attemptCooldownMs) return;
+    pendingOpen = true;
+    lastAttempt = now;
+
+    const fallbackUrl = meetingLink.getAttribute("href") || calendlyEmbedUrl;
+
+    ensureCalendlyAssets()
+      .then((calendly) => {
+        try {
+          calendly.initPopupWidget({ url: calendlyEmbedUrl });
+        } catch (error) {
+          console.error("Calendly popup failed, opening booking page:", error);
+          appWindow.location.assign(fallbackUrl);
+        } finally {
+          pendingOpen = false;
+        }
+      })
+      .catch((error) => {
+        pendingOpen = false;
+        console.error(
+          "Calendly assets failed to load, opening booking page:",
+          error
+        );
+        appWindow.location.assign(fallbackUrl);
+      });
   });
 })();

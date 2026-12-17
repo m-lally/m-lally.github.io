@@ -56,10 +56,12 @@ test("desktop layout keeps multi-column grids", async ({ page }) => {
 
   const summaryColumns = await getGridColumnCount(page, ".build-grid");
   const notesColumns = await getGridColumnCount(page, ".two-column-notes");
+  const experienceColumns = await getGridColumnCount(page, ".experience-entry");
   const footerDirection = await getFlexDirection(page, ".footer-inner");
 
   expect(summaryColumns).toBe(3);
   expect(notesColumns).toBe(2);
+  expect(experienceColumns).toBe(2);
   expect(footerDirection).toBe("row");
 });
 
@@ -69,10 +71,12 @@ test("tablet layout reduces summary grid columns", async ({ page }) => {
 
   const summaryColumns = await getGridColumnCount(page, ".build-grid");
   const notesColumns = await getGridColumnCount(page, ".two-column-notes");
+  const experienceColumns = await getGridColumnCount(page, ".experience-entry");
   const footerDirection = await getFlexDirection(page, ".footer-inner");
 
   expect(summaryColumns).toBe(2);
   expect(notesColumns).toBe(2);
+  expect(experienceColumns).toBe(2);
   expect(footerDirection).toBe("row");
 });
 
@@ -82,6 +86,7 @@ test("mobile layout stacks content and avoids horizontal scroll", async ({ page 
 
   const summaryColumns = await getGridColumnCount(page, ".build-grid");
   const notesColumns = await getGridColumnCount(page, ".two-column-notes");
+  const experienceColumns = await getGridColumnCount(page, ".experience-entry");
   const footerDirection = await getFlexDirection(page, ".footer-inner");
 
   const overflow = await page.evaluate(() => {
@@ -91,6 +96,7 @@ test("mobile layout stacks content and avoids horizontal scroll", async ({ page 
 
   expect(summaryColumns).toBe(1);
   expect(notesColumns).toBe(1);
+  expect(experienceColumns).toBe(1);
   expect(footerDirection).toBe("column");
   expect(overflow).toBeLessThanOrEqual(1);
 });
