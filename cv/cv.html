@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marc Lally | Senior Full Stack / Platform Engineer</title>
+<style>
+:root {
+  --ink:#1d2732; --ink-soft:#344252; --muted:#607184; --faint:#7b8997;
+  --paper:#ffffff; --panel:#f2f5f5; --panel-2:#f7f8f7; --line:#d9e0e1;
+  --line-strong:#c5d0d2; --copper:#b8612b; --teal:#00877d; --teal-soft:#eaf5f3;
+  --copper-soft:#fbf2ec; --display:'Nimbus Sans Narrow','Lato','Arial Narrow',sans-serif;
+  --body:'Lato','Inter',Arial,sans-serif;
+}
+*{box-sizing:border-box}
+@page{size:A4;margin:0}
+html,body{margin:0;padding:0;background:#e9edef;color:var(--ink);font-family:var(--body)}
+body{-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important}
+.page{position:relative;width:210mm;height:297mm;overflow:hidden;padding:12mm 14.5mm 14mm;background:var(--paper);page-break-after:always}
+.page:last-child{page-break-after:auto}
+.content{position:relative;z-index:1;height:100%;display:flex;flex-direction:column}
+h1,h2,h3,p{margin-top:0}
+.eyebrow{display:flex;align-items:center;gap:9px;color:var(--teal);font-size:7.7pt;font-weight:900;letter-spacing:.18em;text-transform:uppercase}
+.eyebrow:before{content:"";width:25px;height:2px;background:var(--copper)}
+h1{margin:6px 0 5px;font-family:var(--display);font-size:48pt;line-height:.9;font-weight:700;letter-spacing:.005em;color:var(--ink)}
+.roleline{margin:0;color:var(--teal);font-size:13pt;font-weight:900;letter-spacing:.02em}
+.stackline{margin:7px 0 0;color:var(--muted);font-size:9pt;letter-spacing:.02em}
+.contact-row{display:flex;flex-wrap:wrap;gap:6px;margin-top:13px}
+.contact{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line-strong);border-radius:999px;padding:4px 9px;background:#fff;color:var(--ink-soft);font-size:7.2pt;font-weight:800;white-space:nowrap}
+.contact .dot{width:5px;height:5px;border-radius:50%;background:var(--copper)}
+.contact a{color:inherit;text-decoration:none}
+.thin-rule{height:1px;background:var(--line);margin:13px 0 12px}
+.section-head{display:flex;align-items:center;gap:10px;margin:0 0 8px;color:var(--ink);font-size:8.7pt;font-weight:900;letter-spacing:.16em;text-transform:uppercase}
+.section-head:after{content:"";height:1px;background:var(--line);flex:1}
+.intro-grid{display:grid;grid-template-columns:1.55fr .9fr;gap:15px;align-items:stretch}
+.intro-copy{padding-top:2px}
+.intro-copy .label{margin-bottom:5px;color:var(--teal);font-size:7.3pt;font-weight:900;letter-spacing:.14em;text-transform:uppercase}
+.intro-copy p{margin:0 0 6px;color:var(--ink-soft);font-size:8.55pt;line-height:1.42}
+.intro-copy p:last-child{margin-bottom:0}
+.focus-panel{position:relative;overflow:hidden;border:1px solid var(--line-strong);border-radius:8px;padding:13px 14px;background:linear-gradient(145deg,#fff,#f2f6f5);box-shadow:0 8px 24px rgba(29,39,50,.06)}
+.focus-panel:after{content:"";position:absolute;inset:8px;border:1px solid #e1e7e7;border-radius:5px;pointer-events:none}
+.focus-panel .label{position:relative;z-index:1;color:var(--teal);font-size:7pt;font-weight:900;letter-spacing:.15em;text-transform:uppercase}
+.focus-panel .big{position:relative;z-index:1;display:block;margin:8px 0;color:var(--ink);font-size:16pt;font-weight:900;line-height:1.08}
+.focus-panel p{position:relative;z-index:1;margin:0;color:var(--muted);font-size:8pt;line-height:1.43}
+.focus-line{display:flex;align-items:center;gap:8px;margin:10px 0 3px;color:var(--teal);font-size:6.7pt;font-weight:900;letter-spacing:.12em;text-transform:uppercase}
+.focus-line i{width:3px;height:3px;border-radius:50%;background:var(--copper)}
+.diagram-wrap{margin:3px 0 11px;padding:11px 12px 9px;border:1px solid var(--line-strong);border-radius:8px;background:#f8faf9}
+.diagram-title{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:9px}
+.diagram-title strong{color:var(--ink);font-size:8pt;font-weight:900;letter-spacing:.11em;text-transform:uppercase}
+.diagram-title span{color:var(--faint);font-size:6.8pt;letter-spacing:.05em}
+.system-flow{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;position:relative}
+.system-node{position:relative;min-height:65px;padding:8px 8px 7px;border:1px solid #a7d6d1;border-radius:6px;background:linear-gradient(145deg,#f0f9f7,#fff)}
+.system-node:not(:last-child):after{content:"";position:absolute;right:-16px;top:31px;width:15px;height:1px;background:var(--copper)}
+.system-node:not(:last-child):before{content:"";position:absolute;right:-16px;top:27px;width:7px;height:7px;border-top:1px solid var(--copper);border-right:1px solid var(--copper);transform:rotate(45deg)}
+.system-node .num{color:var(--copper);font-size:6.4pt;font-weight:900;letter-spacing:.11em}
+.system-node h3{margin:3px 0;color:var(--ink);font-size:8pt;font-weight:900}
+.system-node p{margin:0;color:var(--muted);font-size:6.9pt;line-height:1.32}
+.ai-rail{display:flex;align-items:center;gap:9px;margin-top:7px;border:1px solid #e6c8b3;border-radius:6px;padding:6px 8px;background:var(--copper-soft)}
+.ai-rail strong{color:var(--copper);font-size:6.8pt;letter-spacing:.1em;text-transform:uppercase;white-space:nowrap}
+.ai-rail span{color:var(--ink-soft);font-size:6.9pt;line-height:1.3}
+.crosscut{display:flex;gap:6px;flex-wrap:wrap;margin-top:7px}
+.crosscut span{color:var(--ink-soft);border:1px solid var(--line);border-radius:999px;padding:3px 7px;background:#fff;font-size:6.5pt;font-weight:800}
+.skills-grid{display:grid;grid-template-columns:1fr 1fr;gap:7px 9px}
+.skill-group{padding:7px 9px 6px;border-left:2px solid var(--teal);background:var(--panel);border-radius:0 5px 5px 0;min-height:42px}
+.skill-group h3{margin:0 0 3px;color:var(--ink);font-size:7pt;font-weight:900;letter-spacing:.07em;text-transform:uppercase}
+.skill-group p{margin:0;color:var(--ink-soft);font-size:7.15pt;line-height:1.35}
+.education-strip{display:flex;align-items:center;gap:9px;margin-top:8px;padding:7px 9px;border-left:2px solid var(--copper);background:var(--copper-soft);color:var(--ink-soft);font-size:7.2pt}
+.education-strip span:first-child{color:var(--teal);font-size:6.6pt;font-weight:900;letter-spacing:.11em}
+.education-strip strong{color:var(--ink);font-size:7.7pt}
+.education-strip i{width:1px;height:11px;background:var(--line-strong)}
+.page-footer{position:absolute;left:14.5mm;right:14.5mm;bottom:7mm;display:flex;justify-content:space-between;align-items:center;padding-top:5px;border-top:1px solid var(--line);color:var(--faint);font-size:6.5pt;letter-spacing:.055em}
+.page-footer strong{color:var(--ink-soft);font-weight:900}
+.page-mark{color:var(--teal);font-size:6.8pt;font-weight:900;letter-spacing:.14em}
+.page-title{margin:7px 0 3px;color:var(--ink);font-family:var(--display);font-size:25pt;line-height:1;font-weight:700}
+.page-subtitle{margin:0;color:var(--muted);font-size:8.4pt;line-height:1.4}
+.experience-intro{margin:10px 0 9px;padding:8px 10px;border:1px solid #c8e3df;border-radius:6px;background:var(--teal-soft);color:var(--ink-soft);font-size:7.6pt;line-height:1.38}
+.experience-intro strong{color:var(--teal)}
+.job-list{display:flex;flex-direction:column;gap:0}
+.job{display:grid;grid-template-columns:37mm minmax(0,1fr);gap:0 7mm;padding:8px 0 7px;border-bottom:1px solid var(--line);break-inside:avoid}
+.job:first-child{padding-top:3px}
+.job-meta{padding-top:2px}
+.job-date{display:block;color:var(--copper);font-size:7pt;font-weight:900;letter-spacing:.06em;line-height:1.35}
+.job-type{display:inline-block;margin-top:5px;padding:2px 6px;border:1px solid var(--line-strong);border-radius:999px;color:var(--muted);font-size:6.1pt;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+.job-heading{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin:0 0 4px}
+.job-heading h3{margin:0;color:var(--ink);font-size:9.2pt;font-weight:900;line-height:1.15}
+.job-role{margin:2px 0 0;color:var(--teal);font-size:7.5pt;font-weight:800;line-height:1.2}
+.job ul{display:grid;gap:3px;margin:0;padding:0 0 0 12px;list-style:disc}
+.job li{padding-left:1px;color:var(--ink-soft);font-size:7.55pt;line-height:1.31}
+.job li::marker{color:var(--teal)}
+.history-section{margin-top:9px;padding-top:8px;border-top:1px solid var(--line-strong)}
+.history-section .section-head{margin-bottom:4px}
+.history-intro{margin:0 0 6px;color:var(--muted);font-size:7pt;line-height:1.3}
+.history-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}
+.history-item{display:grid;grid-template-columns:33mm minmax(0,1fr);gap:5px;align-items:baseline;padding:4px 0;border-bottom:1px solid #edf0f0}
+.history-date{color:var(--copper);font-size:6.4pt;font-weight:900;white-space:nowrap}
+.history-role{color:var(--muted);font-size:6.6pt;line-height:1.2}
+.history-item strong{grid-column:2;color:var(--ink);font-size:7.4pt;font-weight:900;line-height:1.2}
+.career-throughline{margin-top:8px;padding:7px 9px;border:1px solid var(--line-strong);border-radius:6px;background:#f8faf9}
+.career-throughline h3{margin:0 0 5px;color:var(--ink);font-size:7pt;font-weight:900;letter-spacing:.12em;text-transform:uppercase}
+.bridge-sequence{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.bridge-step{padding:5px 7px;border:1px solid var(--line);border-radius:4px;background:#fff}
+.bridge-step b{display:block;margin-bottom:2px;color:var(--copper);font-size:6.2pt;letter-spacing:.06em;text-transform:uppercase}
+.bridge-step span{display:block;color:var(--ink-soft);font-size:6.3pt;line-height:1.25}
+@media screen{body{padding:12px 0}.page{margin:0 auto 14px;box-shadow:0 8px 32px rgba(25,38,48,.12)}}
+</style>
+</head>
+<body>
+<section class="page">
+  <div class="content">
+    <div class="eyebrow">Engineering · Platform · Applied AI</div>
+    <h1>Marc Lally</h1>
+    <p class="roleline">Senior Full Stack / Platform Engineer</p>
+    <p class="stackline">TypeScript · Node.js · React · AWS · Distributed Systems · AI Engineering</p>
+    <div class="contact-row">
+      <span class="contact"><i class="dot"></i><a href="mailto:marc.lally@gmail.com">marc.lally@gmail.com</a></span>
+      <span class="contact"><i class="dot"></i><a href="https://m-lally.github.io">m-lally.github.io</a></span>
+      <span class="contact"><i class="dot"></i><a href="https://www.linkedin.com/in/marclally/">LinkedIn</a></span>
+      <span class="contact"><i class="dot"></i><a href="https://github.com/m-lally">GitHub</a></span>
+    </div>
+    <div class="thin-rule"></div>
+    <div class="intro-grid">
+      <div class="intro-copy">
+        <div class="label">Professional profile</div>
+        <p>I design and build reliable production systems across the full stack, from React interfaces and Node.js services to distributed AWS infrastructure, payment systems and AI-powered workflows. JavaScript and TypeScript are central to my career; Node.js and React are core, with significant depth in Python and Rust for services, tooling and AI systems.</p>
+        <p>I design distributed systems with transaction reliability, idempotency and security built in. I lead technical delivery across enterprise and startup teams, owning architecture, API contracts, CI/CD, observability and engineering standards. I apply the same production discipline to AI: evaluation, observability and security are designed in, not bolted on.</p>
+        <div class="focus-line"><i></i>Full stack <i></i>Distributed platforms <i></i>Payments & identity <i></i>Applied AI</div>
+      </div>
+      <aside class="focus-panel"><span class="label">Current focus</span><strong class="big">Distributed systems + AI engineering</strong><p>Cloud-native platforms, serverless architecture, secure payment and identity systems, and production agentic AI workflows.</p></aside>
+    </div>
+    <div class="diagram-wrap">
+      <div class="diagram-title"><strong>ENGINEERING VIEW</strong><span>Conceptual engineering view</span></div>
+      <div class="system-flow">
+        <div class="system-node"><span class="num">LAYER 01</span><h3>Experience</h3><p>React · TypeScript<br>Next.js · UX systems</p></div>
+        <div class="system-node"><span class="num">LAYER 02</span><h3>Services & APIs</h3><p>Node.js · Rust · Python<br>REST · GraphQL</p></div>
+        <div class="system-node"><span class="num">LAYER 03</span><h3>Events & data</h3><p>SQS · SNS · PostgreSQL<br>MongoDB · Redis</p></div>
+        <div class="system-node"><span class="num">LAYER 04</span><h3>Cloud platform</h3><p>AWS Lambda · API Gateway<br>DynamoDB · IaC</p></div>
+      </div>
+      <div class="ai-rail"><strong>AI / agent layer</strong><span>Agents · tool orchestration · structured outputs · evaluation · production integration</span></div>
+      <div class="crosscut"><span>Security & identity</span><span>Reliability & idempotency</span><span>Observability</span><span>Testing & delivery</span></div>
+    </div>
+    <div class="section-head">Technical toolkit</div>
+    <div class="skills-grid">
+      <div class="skill-group"><h3>Languages & frontend</h3><p>TypeScript, JavaScript, Python, Rust, Go, PHP · React, Next.js, JSX, browser APIs, component architecture</p></div>
+      <div class="skill-group"><h3>Backend & API design</h3><p>Node.js, REST, GraphQL, FastAPI, microservices, event-driven systems, API architecture</p></div>
+      <div class="skill-group"><h3>Cloud & infrastructure</h3><p>AWS, Lambda, API Gateway, SQS, SNS, DynamoDB, Docker, Linux, CI/CD, Terraform, CloudFormation, IaC</p></div>
+      <div class="skill-group"><h3>AI engineering</h3><p>OpenAI API, OpenAI Agents SDK, PydanticAI, LangChain, LangSmith, Gradio, LLM applications, agent workflows, tool orchestration, structured outputs, evaluation</p></div>
+      <div class="skill-group"><h3>Data & databases</h3><p>PostgreSQL, MongoDB, Redis, Elasticsearch, DynamoDB, MySQL</p></div>
+      <div class="skill-group"><h3>Security & payments</h3><p>OAuth 2.0, JWT, IAM, SSO, PCI DSS, Stripe, Adyen, cryptographic techniques (HKDF, AES-256-GCM, HMAC-SHA256), encryption, threat modelling</p></div>
+      <div class="skill-group"><h3>Testing & quality</h3><p>Jest, Vitest, Playwright, Cypress, Supertest, Pact, React Testing Library, TDD</p></div>
+      <div class="skill-group"><h3>Engineering leadership</h3><p>Technical direction, architecture, API contracts, CI/CD, engineering standards, mentoring, delivery planning</p></div>
+    </div>
+    <div class="education-strip"><span>EDUCATION</span><strong>Computer Science BSc</strong><i></i><span>University College London · 1992</span></div>
+  </div>
+  <div class="page-footer"><span><strong>MARC LALLY</strong> · SENIOR FULL STACK / PLATFORM ENGINEER</span><span class="page-mark">01 / 03</span></div>
+</section>
+<section class="page">
+  <div class="content">
+    <div class="eyebrow">Career · Selected recent experience</div>
+    <h2 class="page-title">Recent experience</h2>
+    <p class="page-subtitle">Recent roles in detail, with emphasis on architecture, delivery, engineering outcomes and technical leadership.</p>
+    <div class="experience-intro"><strong>Experience in focus</strong> &nbsp; The most recent positions include fuller descriptions. Earlier roles are listed in a compact timeline on the following page; the profile site retains the wider career detail.</div>
+    <div class="job-list"><article class="job">
+      <div class="job-meta"><span class="job-date">FEB 2026 – PRESENT</span><span class="job-type">Founder</span></div>
+      <div class="job-body"><div class="job-heading"><div><h3>PayStacks</h3><p class="job-role">CTO &amp; Founder</p></div></div><ul><li>Lead the technical direction of a payment services gateway built around a high-security Rust REST API, with SDKs for Rust, TypeScript and Node.js and a sandbox for integration testing.</li><li>Designed Hydra Ephemeral Channel Encryption (HECE): a per-request AES-256-GCM key derived with HKDF-SHA256, with HMAC-SHA256 binding each API call to its exact request path and timestamp.</li><li>Built real-time hybrid AI/ML transaction scoring with review queues, threshold controls and online feedback learning; own the Next.js and React product, including dashboards, workbench, audit and security logs, with Jest, Vitest and Playwright coverage.</li><li>Built production agents for social integrations, support, sales and security, plus technical design-review workflows using PydanticAI, OpenAI Agents SDK, LangChain, LangSmith, Gradio and FastAPI.</li></ul></div>
+    </article><article class="job">
+      <div class="job-meta"><span class="job-date">FEB 2025 – JAN 2026</span><span class="job-type">Contract</span></div>
+      <div class="job-body"><div class="job-heading"><div><h3>Virgin Atlantic</h3><p class="job-role">Senior Full Stack Engineer</p></div></div><ul><li>Architected AI-assisted security workflows using vector embeddings to surface anomalies in high-throughput identity logs, improving threat-detection speed.</li><li>Delivered high-throughput Node.js microservices on AWS Lambda and DynamoDB with fine-grained IAM; tuned concurrency, execution-context reuse, GSI/LSI performance, request batching and SQS processing to improve latency and throughput.</li><li>Hardened OAuth 2.0 and JWT identity flows through threat modelling and automated dependency scanning; introduced TDD with Jest and Supertest plus Pact contract tests for service boundaries.</li><li>Established structured logging, distributed tracing, AWS X-Ray and New Relic metrics, and built agent workflows with PydanticAI, OpenAI Agents SDK, LangChain and LangSmith to automate DevOps tasks alongside Lambda and state-machine workflows.</li></ul></div>
+    </article><article class="job">
+      <div class="job-meta"><span class="job-date">MAR 2023 – DEC 2024</span><span class="job-type">Contract</span></div>
+      <div class="job-body"><div class="job-heading"><div><h3>Codeium</h3><p class="job-role">Senior Full Stack Engineer / Tech Lead</p></div></div><ul><li>Developed enterprise AI coding assistants across the full stack, focusing on real-time inference delivery and high-throughput vector-indexing workflows.</li><li>Architected React and TypeScript interfaces for complex developer workflows, including VS Code and JetBrains IDE integrations; improved state management and client-side performance using Redux and Zustand.</li><li>Designed zero-trust authentication and authorisation for multi-tenant deployments, and established Playwright, Cypress and Jest end-to-end testing with automated CI/CD to stabilise releases.</li></ul></div>
+    </article><article class="job">
+      <div class="job-meta"><span class="job-date">JUL 2022 – FEB 2023</span><span class="job-type">Contract</span></div>
+      <div class="job-body"><div class="job-heading"><div><h3>Shell Global Energy</h3><p class="job-role">Senior Full Stack Engineer</p></div></div><ul><li>Engineered a horizontally scalable GraphQL layer with Apollo Server on Node.js and Lambda, using DataLoader batching and Redis caching for high-throughput transaction workloads.</li><li>Built Stripe and Adyen payment pipelines with controls aligned to PCI DSS Level 1 requirements, idempotency keys, webhook retries, JWT and OAuth 2.0; added circuit breakers, bulkheads and dead-letter queues for fault tolerance.</li><li>Implemented CloudWatch, X-Ray and custom monitoring; improved delivery to 5+ releases daily through CI/CD, feature flags and recovery drills, using Terraform and CloudFormation to modernise infrastructure.</li><li>Mentored 6+ engineers in distributed systems and payment processing, conducted 40+ technical interviews, and designed a Next.js, React and TypeScript interface for internal tooling and order management.</li></ul></div>
+    </article><article class="job">
+      <div class="job-meta"><span class="job-date">JUN 2021 – JUL 2022</span></div>
+      <div class="job-body"><div class="job-heading"><div><h3>Studio Rotate</h3><p class="job-role">Senior Full Stack Engineer / Tech Lead</p></div></div><ul><li>Directed delivery of high-visibility Next.js and Vue.js applications, defining API contracts and schema governance and building a Node.js serverless API shared by multiple frontends.</li><li>Built AWS infrastructure with Terraform and GitHub Actions CI/CD; introduced ESLint, Prettier, trunk-based development and peer review, while mentoring senior engineers on system design and profiling.</li><li>Established observability and alerting, resolved performance bottlenecks through analysis and post-mortems, and delivered serverless APIs and frontends for Chilly’s and Big Green Egg.</li></ul></div>
+    </article></div>
+  </div>
+  <div class="page-footer"><span><strong>MARC LALLY</strong> · SENIOR FULL STACK / PLATFORM ENGINEER</span><span class="page-mark">02 / 03</span></div>
+</section>
+<section class="page">
+  <div class="content">
+    <div class="eyebrow">Career · Further recent experience</div>
+    <h2 class="page-title">Product, platforms & delivery</h2>
+    <p class="page-subtitle">Further engineering roles spanning full-stack product delivery, backend architecture, financial data and immersive media.</p>
+    <div class="job-list"><article class="job">
+      <div class="job-meta"><span class="job-date">DEC 2020 – JUN 2021</span><span class="job-type">Contract</span></div>
+      <div class="job-body"><div class="job-heading"><div><h3>Sainsbury&#x27;s Digital</h3><p class="job-role">Senior Backend Engineer</p></div></div><ul><li>Modernised Node.js and TypeScript services into a modular architecture, patched critical vulnerabilities and integrated the Google DV360 API through Next.js middleware to process large ad-impression datasets.</li><li>Improved React rendering performance through bundle reduction and code splitting; strengthened security with end-to-end encryption, field-level access controls and AWS KMS.</li><li>Led GraphQL schema and cross-team API-contract walkthroughs, created reusable components and utilities, and improved PostgreSQL through indexing, PgBouncer pooling and schema normalisation.</li></ul></div>
+    </article><article class="job">
+      <div class="job-meta"><span class="job-date">DEC 2019 – NOV 2020</span><span class="job-type">Contract</span></div>
+      <div class="job-body"><div class="job-heading"><div><h3>KFC Europe</h3><p class="job-role">Senior Full Stack Engineer / Tech Lead</p></div></div><ul><li>Orchestrated integrations between web ordering, NCR/MICROS POS systems and loyalty platforms, defining API boundaries and Pact contract tests across microservices.</li><li>Designed multi-tenant AWS Lambda services secured with OAuth 2.0 and JWT for PCI DSS Level 1 requirements; designed PostgreSQL and DynamoDB schemas targeting sub-50ms p95 latency, with Redis and CloudFront caching.</li><li>Coordinated global delivery across teams shipping 50+ features monthly; mentored six engineers, tuned Lambda cold starts and costs, and built infrastructure with Terraform, CloudFormation, SQS and SNS.</li></ul></div>
+    </article><article class="job">
+      <div class="job-meta"><span class="job-date">FEB 2019 – NOV 2019</span><span class="job-type">Contract</span></div>
+      <div class="job-body"><div class="job-heading"><div><h3>Preqin</h3><p class="job-role">Senior Frontend Engineer</p></div></div><ul><li>Directed frontend architecture for a high-traffic financial platform, combining React, TypeScript and Elasticsearch for institutional-investor search and complex data visualisation.</li><li>Improved Core Web Vitals with Webpack configuration and code splitting; authored accessibility- and performance-focused specifications, implemented Jest and React Testing Library suites, mentored engineers and optimised Elasticsearch mappings and queries.</li></ul></div>
+    </article><article class="job">
+      <div class="job-meta"><span class="job-date">JAN 2018 – DEC 2018</span><span class="job-type">Contract</span></div>
+      <div class="job-body"><div class="job-heading"><div><h3>MelodyVR</h3><p class="job-role">Senior Frontend Engineer</p></div></div><ul><li>Built a custom React CMS on Node.js and serverless infrastructure so content teams could orchestrate and distribute VR assets; designed a component-driven UI using Storybook and design tokens.</li><li>Managed high-frequency content pipelines and schema stability; introduced Terraform-based CI/CD that reduced deployment cycles from hours to minutes and enabled 16x faster shipping, alongside performance and Jest/Supertest improvements.</li></ul></div>
+    </article></div>
+    <div class="history-section">
+      <div class="section-head">Earlier career · 2017 and before</div>
+      <p class="history-intro">A concise timeline of earlier roles. Dates, titles and organisations are shown here; the full professional history is available at <strong>m-lally.github.io</strong>.</p>
+      <div class="history-grid"><div class="history-item"><span class="history-date">APR 2017 – NOV 2017</span><span class="history-role">Senior Backend Engineer</span><strong>Big Clever Learning</strong></div><div class="history-item"><span class="history-date">OCT 2016 – MAR 2017</span><span class="history-role">Senior Backend Engineer</span><strong>FutureBrand</strong></div><div class="history-item"><span class="history-date">JAN 2015 – SEP 2016</span><span class="history-role">Senior Full Stack Engineer / Team Lead</span><strong>Purple Bridge Publishing</strong></div><div class="history-item"><span class="history-date">MAY 2006 – OCT 2014</span><span class="history-role">Senior Full Stack Engineer</span><strong>MediaCode London</strong></div><div class="history-item"><span class="history-date">MAR 2001 – FEB 2006</span><span class="history-role">Business Support Analyst</span><strong>Orange</strong></div><div class="history-item"><span class="history-date">1997 – 2001</span><span class="history-role">Software Developer</span><strong>HSBC</strong></div><div class="history-item"><span class="history-date">1994 – 1997</span><span class="history-role">Software Developer</span><strong>Next Ltd</strong></div></div>
+    </div>
+    <div class="career-throughline">
+      <h3>Career throughline</h3>
+      <div class="bridge-sequence">
+        <div class="bridge-step"><b>01 · Foundations</b><span>Software delivery, data systems and enterprise integration</span></div>
+        <div class="bridge-step"><b>02 · Full stack</b><span>Modern web platforms, APIs and product engineering</span></div>
+        <div class="bridge-step"><b>03 · Platforms</b><span>Distributed systems, AWS, payments and identity</span></div>
+        <div class="bridge-step"><b>04 · Applied AI</b><span>Production agents, orchestration and evaluation</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="page-footer"><span><strong>MARC LALLY</strong> · FULL CAREER HISTORY AT M-LALLY.GITHUB.IO</span><span class="page-mark">03 / 03</span></div>
+</section>
+</body>
+</html>
