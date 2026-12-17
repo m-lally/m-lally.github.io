@@ -269,7 +269,7 @@
 (function initCalendlyOverlay() {
   const appWindow = /** @type {AppWindow} */ (window);
   const calendlyEmbedUrl =
-    "https://calendly.com/marc-lally/30min?background_color=0a0a0b&text_color=fafafa&primary_color=e4a853";
+    "https://calendly.com/marc-lally/30min?background_color=11161d&text_color=f4efe6&primary_color=d97732&hide_gdpr_banner=1";
   const mobileQuery = "(max-width: 768px)";
   const attemptCooldownMs = 750;
 

@@ -132,7 +132,7 @@ test.describe("Calendly booking resilience", () => {
     ).toHaveCount(1);
     const options = await page.evaluate(() => window.__calendlyOptions);
     expect(options.url).toContain(
-      "https://calendly.com/marc-lally/30min?background_color=0a0a0b"
+      "https://calendly.com/marc-lally/30min?background_color=11161d"
     );
   });
 

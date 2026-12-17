@@ -1488,11 +1488,21 @@ h3.section-title {
 /* Calendly popup: let the booking form fill the viewport instead of Calendly's
    fixed 1000x700 box, which leaves the form scrolling inside the container.
    Calendly's widget.css loads after this stylesheet, hence !important. */
+body .calendly-overlay {
+  background: rgba(11, 14, 18, 0.78) !important;
+  -webkit-backdrop-filter: blur(3px);
+  backdrop-filter: blur(3px);
+}
+
 body .calendly-overlay .calendly-popup {
   width: min(1040px, 94vw) !important;
   max-width: min(1040px, 94vw) !important;
   height: min(92vh, 980px) !important;
   max-height: 92vh !important;
+  border: 1px solid rgba(244, 239, 230, 0.16);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 22px 70px rgba(0, 0, 0, 0.32);
 }
 
 body .calendly-overlay .calendly-popup-content {
@@ -1503,6 +1513,17 @@ body .calendly-overlay .calendly-popup-content {
 body .calendly-overlay .calendly-popup-content iframe {
   width: 100% !important;
   height: 100% !important;
+}
+
+body .calendly-overlay .calendly-popup-close {
+  background: transparent url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 14 14'%3E%3Cpath d='M1 1l12 12M13 1L1 13' stroke='%23f4efe6' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat center / 13px 13px !important;
+  opacity: 0.7;
+  transition: opacity 180ms ease;
+}
+
+body .calendly-overlay .calendly-popup-close:hover,
+body .calendly-overlay .calendly-popup-close:focus-visible {
+  opacity: 1;
 }
 
 @media print {
