@@ -265,7 +265,7 @@ img {
   border: 1px solid rgba(217, 119, 50, 0.64);
   border-radius: 999px;
   background: #d97732;
-  color: #f4efe6;
+  color: #11161d;
   font-weight: 800;
   box-shadow: 0 16px 32px rgba(217, 119, 50, 0.18);
   transition: transform 180ms ease, background 180ms ease, border-color 180ms ease;
@@ -285,6 +285,7 @@ img {
 .meeting-cta {
   border-color: rgba(81, 214, 196, 0.42);
   background: rgba(81, 214, 196, 0.1);
+  color: #f4efe6;
   box-shadow: none;
 }
 .meeting-cta:hover, .meeting-cta:focus-visible {
@@ -293,6 +294,10 @@ img {
 }
 .meeting-cta i {
   color: #51d6c4;
+}
+
+.hero-cta.download-cta {
+  border: 2px solid #000;
 }
 
 .hero-focus-panel {
@@ -815,7 +820,7 @@ h3.section-title {
 .hero-cta--primary {
   border-color: rgba(217, 119, 50, 0.64);
   background: #d97732;
-  color: #f4efe6;
+  color: #11161d;
   box-shadow: 0 16px 32px rgba(217, 119, 50, 0.18);
 }
 .hero-cta--primary:hover, .hero-cta--primary:focus-visible {

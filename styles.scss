@@ -305,7 +305,7 @@ img {
   border: 1px solid rgba(217, 119, 50, 0.64);
   border-radius: 999px;
   background: $copper;
-  color: $paper;
+  color: $ink;
   font-weight: 800;
   box-shadow: 0 16px 32px rgba(217, 119, 50, 0.18);
   transition:
@@ -328,6 +328,7 @@ img {
 .meeting-cta {
   border-color: rgba(81, 214, 196, 0.42);
   background: rgba(81, 214, 196, 0.1);
+  color: $paper;
   box-shadow: none;
 
   &:hover,
@@ -339,6 +340,10 @@ img {
   i {
     color: $teal;
   }
+}
+
+.hero-cta.download-cta {
+  border: 2px solid #000;
 }
 
 .hero-focus-panel {
@@ -893,7 +898,7 @@ h3.section-title {
 .hero-cta--primary {
   border-color: rgba(217, 119, 50, 0.64);
   background: $copper;
-  color: $paper;
+  color: $ink;
   box-shadow: 0 16px 32px rgba(217, 119, 50, 0.18);
 
   &:hover,
