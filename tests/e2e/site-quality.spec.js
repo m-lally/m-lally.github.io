@@ -24,7 +24,7 @@ test.describe("static readability and accessibility", () => {
     ).toBeVisible();
     await expect(page.locator(".tech-category")).toHaveCount(12);
     await expect(
-      page.locator('a[href="cv/cv.pdf?v=20260330-5"]')
+      page.locator('a[href="cv/cv.pdf?v=20261218-1"]')
     ).toHaveCount(2);
     await expect(page.locator("#meetingLink")).toHaveAttribute(
       "href",

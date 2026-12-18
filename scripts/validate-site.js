@@ -15,7 +15,7 @@ const {
 
 const ROOT_DIR = path.resolve(__dirname, "..");
 const BASE_URL = "https://m-lally.github.io/";
-const EXPECTED_CV_HREF = "cv/cv.pdf?v=20260330-5";
+const EXPECTED_CV_HREF = "cv/cv.pdf?v=20261218-1";
 const REQUIRED_GRAPH_TYPES = [
   "Person",
   "ProfilePage",
